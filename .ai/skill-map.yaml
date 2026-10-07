@@ -1,0 +1,110 @@
+schema: ai-skill-os/skill-map/v1
+_comment: DecoUp project skills; merged with the Skill OS map by `ai-skills sync` into .ai/knowledge/index/skill-map.yaml
+stages:
+- id: orient
+  skills:
+  - handoff
+- id: shape
+  skills:
+  - decoup-mb-to-spec
+- id: plan
+  skills:
+  - decoup-mb-to-ticket
+- id: ship
+  skills:
+  - mono-to-microservices
+- id: design
+  skills:
+  - decoup-mb-skillui
+  - impeccable
+situations:
+- need: Write or change a feature spec
+  skills:
+  - decoup-mb-to-spec
+  after: approve the exact revision, then decoup-mb-to-ticket
+- need: A spec is approved; break it into work
+  skills:
+  - decoup-mb-to-ticket
+  after: pick one ready ticket and build it with tdd
+- need: Hand the session to another agent or tomorrow-me
+  skills:
+  - handoff
+  after: the next agent starts with knowledge-first
+- need: Design a screen or polish the UI
+  skills:
+  - impeccable
+  - expo-native-ui
+  - expo-design-system
+  after: accessibility and code-review
+- need: Study a reference site or app for design ideas
+  skills:
+  - decoup-mb-skillui
+  after: impeccable shape
+- need: I have a rough idea and don't know the best approach
+  skills:
+  - brainstorm
+  after: decoup-mb-to-spec once a direction is agreed
+- need: The effort is too big for one session (an epic, a migration)
+  skills:
+  - wayfinder
+  after: resolve decision tickets one by one, then decoup-mb-to-spec per feature
+- need: A raw bug report or issue came in
+  skills:
+  - triage
+  after: debugging or decoup-mb-to-spec
+- need: The code is hard to change
+  skills:
+  - refactoring
+  - architecture
+  after: code-review; check mono-to-microservices if boundaries moved
+flows:
+- title: Main path · idea to shipped change
+  steps:
+  - - brainstorm
+    - wayfinder
+  - - decoup-mb-to-spec
+  - - Approve exact revision
+  - - decoup-mb-to-ticket
+  - - tdd
+    - implementation
+  - - verification
+  - - code-review
+  - - delivery (only when asked)
+  note: Specs and tickets live in .ai/knowledge of this repo; the spec reader is a read-only view.
+- title: Mobile UI · shared brand, native interpretation
+  steps:
+  - - decoup-mb-skillui
+  - - impeccable shape
+  - - Approved shared brand revision
+  - - expo-overview
+  - - expo-native-ui
+    - expo-design-system
+  - - decoup-mb-to-spec
+  - - decoup-mb-to-ticket
+  note: SkillUI evidence feeds Impeccable; it is not native code or an approved brand decision. Browser
+    screenshots and Metro exports do not prove native behaviour.
+next:
+  decoup-mb-to-spec:
+  - decoup-mb-to-ticket
+  decoup-mb-to-ticket:
+  - tdd
+  - implementation
+  handoff:
+  - knowledge-first
+  mono-to-microservices:
+  - architecture
+  brainstorm:
+  - decoup-mb-to-spec
+  - wayfinder
+  requirements:
+  - decoup-mb-to-spec
+  planning:
+  - decoup-mb-to-ticket
+  triage:
+  - debugging
+  - decoup-mb-to-spec
+  decoup-mb-skillui:
+  - impeccable
+  impeccable:
+  - accessibility
+  - code-review

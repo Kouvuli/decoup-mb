@@ -1,5 +1,5 @@
 schema: ai-skill-os/knowledge-facts/v1
-updated_at: '2026-10-07T15:10:32+00:00'
+updated_at: '2026-10-07T16:51:22+00:00'
 facts:
 - id: ci:github-actions
   status: CONFIRMED
@@ -12,21 +12,18 @@ facts:
   detail: dependency 'expo'
   sha256: d817e3ded3a5dcfd8cac47c62e98c1c93029aa6adde0237459b4238836d53f7b
   source: detector
-  planned_in: ../decoup-specs/specs/mobile/DU-MB-marketplace-launch.md:9
 - id: framework:react
   status: CONFIRMED
   evidence: package.json
   detail: dependency 'react'
   sha256: d817e3ded3a5dcfd8cac47c62e98c1c93029aa6adde0237459b4238836d53f7b
   source: detector
-  planned_in: ../decoup-specs/specs/mobile/DU-MB-marketplace-launch.md:134
 - id: framework:react-native
   status: CONFIRMED
   evidence: package.json
   detail: dependency 'react-native'
   sha256: d817e3ded3a5dcfd8cac47c62e98c1c93029aa6adde0237459b4238836d53f7b
   source: detector
-  planned_in: ../decoup-specs/specs/mobile/DU-MB-marketplace-launch.md:134
 - id: language:javascript
   status: CONFIRMED
   evidence: package.json
@@ -37,45 +34,8 @@ facts:
   evidence: tsconfig.json
   sha256: ffa7ce477f01575d308f0b789fee1adb8f08b208ad0c0358f64c28d3aa8d1697
   source: detector
-  planned_in: ../decoup-specs/specs/mobile/DU-MB-marketplace-launch.md:120
 - id: pm:npm
   status: CONFIRMED
   evidence: package-lock.json
   sha256: 6840c3fc0fdb84ff5f6cd4491e09123dc8eb0cf82d2cde0ae32aa34aec61acc1
   source: detector
-requirements:
-- path: ../decoup-specs/specs/mobile/DU-MB-marketplace-launch.md
-  sha256: 925076aefd4c934e1bb02c648d8a3490b750bd9c4fda8ad15856ea5717fcb5ad
-  readable: true
-  id: DU-MB-marketplace-launch
-  status: approved
-- path: ../decoup-specs/specs/mobile/DU-MB-service-booking-launch.md
-  sha256: da905b39b820bbe9f017ae3353e3b2a6028ab98fdbfa1d01cff00d4bdd3ebf1a
-  readable: true
-  id: DU-MB-service-booking-launch
-  status: approved
-- path: ../decoup-specs/specs/shared/DU-SH-account-capabilities.md
-  sha256: 0429f596708eef7218223e7ca808c36f1f551cef202d06fca75b2c8ebafd3ba2
-  readable: true
-  id: DU-SH-account-capabilities
-  status: approved
-- path: ../decoup-specs/specs/shared/DU-SH-brand-visual-language.md
-  sha256: cc03d6572e6e85c4c57c7a4447ca13127df599994c831e20b0f8b155351c2f58
-  readable: true
-  id: DU-SH-brand-visual-language
-  status: approved
-- path: ../decoup-specs/specs/shared/DU-SH-marketplace-transaction-contract.md
-  sha256: 5424b46e106507eb9f197c10acc9296941f67d447df9a42d8c3136e12ce55dbd
-  readable: true
-  id: DU-SH-marketplace-transaction-contract
-  status: approved
-- path: ../decoup-specs/specs/shared/DU-SH-service-booking-contract.md
-  sha256: 9c47137cbc2dffdb6898e80fcf761d3d44eaa7ee76d42a95276a68944876d74c
-  readable: true
-  id: DU-SH-service-booking-contract
-  status: draft
-- path: ../decoup-specs/epics/DU-EP-hcmc-marketplace-services-launch.md
-  sha256: 28b21fad3499c55d535018746d4481d0beee1540acafdda97309fe69fd0bc11f
-  readable: true
-  id: DU-EP-hcmc-marketplace-services-launch
-  status: approved

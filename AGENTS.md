@@ -39,7 +39,7 @@ Skill updates: `ai-skills update --check` (read-only) lists newer versions; appl
 
 ### Issue tracker
 
-Use decoup-mb-to-spec and decoup-mb-to-ticket. Read docs/agents/planning.json and issue-tracker.md. Canonical specs live in the configured sibling decoup-specs/specs/mobile directory. These workflows may write that scoped source after reading its AGENTS.md and authoring/workflow/Trello docs. Other scope changes need explicit authority. No duplicate canonical .scratch spec.
+Use `decoup-mb-to-spec` and `decoup-mb-to-ticket`. Specs are feature items in `.ai/knowledge/requirements/` and tickets are items in `.ai/knowledge/work/`, both in this repo; shared contracts and the epic are pinned copies owned by another repo (`owner:`), edited there only with explicit cross-scope authority. Read `docs/agents/issue-tracker.md`. Trello is disconnected: tickets are local items (`trello.enabled: false`). `ai-skills next` says what to do next.
 
 Delivery hierarchy is Epic → Feature → User Story → Acceptance Criterion → repo-owned ticket. Trello cards are tickets, not copies of Epics or Stories; preserve verified `DE-` keys separately from stable local draft IDs.
 
@@ -49,7 +49,7 @@ Use the same local vocabulary as web/BE; read docs/agents/triage-labels.md. Trel
 
 ### Domain docs
 
-One CONTEXT.md glossary plus docs/adr. Read docs/agents/domain.md; shared requirements remain in decoup-specs.
+One CONTEXT.md glossary plus docs/adr. Read docs/agents/domain.md; requirements are items in `.ai/knowledge/requirements/`.
 
 ### Living migration guidance
 
@@ -113,8 +113,8 @@ Installed skills:
 
 Project skills (owned by this repo, not managed by ai-skills; same directory):
 - `decoup-mb-skillui`: Extract design-system evidence from an explicitly selected website, repository or local frontend using the SkillUI CLI, then prepare it for native adaptation th...
-- `decoup-mb-to-spec`: Writes or revises a DecoUp mobile feature spec (or its epic) in the shared decoup-specs repo, interviewing through unresolved decisions first and keeping stable...
-- `decoup-mb-to-ticket`: Breaks an approved DecoUp mobile spec into small repo-owned tickets saved as local drafts under .scratch/trello/, each mapped to its epic, spec revision, user s...
+- `decoup-mb-to-spec`: Writes or revises a DecoUp mobile feature spec (or epic) as a requirement item in this repo's .ai/knowledge/requirements/, interviewing through unresolved decis...
+- `decoup-mb-to-ticket`: Breaks an approved DecoUp mobile feature into small repo-owned tickets written as .ai/knowledge/work/ items, each mapped to its feature revision, user stories a...
 - `handoff`: Compact the current conversation into a handoff document for another agent to pick up.
 - `impeccable`: Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise...
 - `mono-to-microservices`: Maintain DecoUp mobile client compatibility as module boundaries and backend contracts evolve, and assess a requested service-extraction impact without turning ...
