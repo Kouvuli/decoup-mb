@@ -1,6 +1,6 @@
 ---
 name: mono-to-microservices
-description: Maintain DecoUp mobile client compatibility as module boundaries and backend contracts evolve, and assess a requested service-extraction impact without turning ordinary native feature work into a microservices migration.
+description: Maintain DecoUp mobile client compatibility as module boundaries and backend contracts evolve, and assess a requested service-extraction impact without turning ordinary native feature work into a microservices migration. Use when implementing, reviewing or refactoring code that touches module boundaries or contracts, or when asked to refresh migration state or plan an extraction.
 ---
 
 # Mobile migration readiness

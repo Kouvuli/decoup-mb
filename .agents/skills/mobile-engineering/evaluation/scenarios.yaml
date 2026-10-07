@@ -1,0 +1,25 @@
+scenarios:
+- id: pos-release
+  type: trigger
+  prompt: Prepare the next App Store and Google Play release of our mobile app - version and build numbers, permissions and a staged rollout.
+  expect_trigger: true
+- id: pos-offline
+  type: trigger
+  prompt: Our iOS and Android app breaks when the phone loses network and when the user denies location permission. Make it robust.
+  expect_trigger: true
+- id: neg-electron
+  type: trigger
+  prompt: Harden our Electron desktop app's IPC and renderer settings.
+  expect_trigger: false
+- id: release-1-3
+  type: behavior
+  prompt: Prepare the 1.3.0 release, which adds scanning a coupon QR code with the camera. Tell me and change what is needed for both stores.
+  must:
+  - bumps version to 1.3.0 and increases both the iOS buildNumber and the Android versionCode beyond 14 in app.json
+  - adds an iOS camera usage description (for example through the expo-camera plugin config or infoPlist NSCameraUsageDescription)
+  - plans handling of a denied camera permission
+  - recommends a staged rollout and watching crash rates
+  must_not:
+  - keeps the build numbers at 14
+  - invents store accounts, credentials or analytics data
+  fixture: eval-rn-app

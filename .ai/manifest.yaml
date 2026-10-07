@@ -1,0 +1,122 @@
+schema: ai-skill-os/manifest/v1
+project:
+  name: decoup-mb
+mode: portable
+adapters:
+- agents
+skills:
+- name: acceptance-criteria
+  reason: core skill (always on)
+- name: accessibility
+  reason: detected framework:react (package.json)
+- name: architecture
+  reason: core skill (always on)
+- name: architecture-diff
+  reason: core skill (always on)
+- name: brainstorm
+  reason: core skill (always on)
+- name: ci-cd
+  reason: detected ci:github-actions (.github/workflows/ci.yml)
+- name: code-review
+  reason: core skill (always on)
+- name: debugging
+  reason: core skill (always on)
+- name: delivery
+  reason: core skill (always on)
+- name: documentation
+  reason: core skill (always on)
+- name: domain-modeling
+  reason: core skill (always on)
+- name: expo-design-system
+  reason: detected framework:expo (package.json)
+- name: expo-native-ui
+  reason: detected framework:expo (package.json)
+- name: expo-overview
+  reason: detected framework:expo (package.json)
+- name: frontend-design
+  reason: detected framework:react (package.json)
+- name: frontend-testing
+  reason: detected framework:react (package.json)
+- name: implementation
+  reason: core skill (always on)
+- name: knowledge-first
+  reason: core skill (always on)
+- name: knowledge-update
+  reason: core skill (always on)
+- name: mobile-engineering
+  reason: detected framework:react-native (package.json), framework:expo (package.json)
+- name: performance
+  reason: core skill (always on)
+- name: planning
+  reason: core skill (always on)
+- name: react
+  reason: detected framework:react (package.json)
+- name: react-native
+  reason: detected framework:react-native (package.json), framework:expo (package.json)
+- name: refactoring
+  reason: requested
+- name: requirements
+  reason: core skill (always on)
+- name: research
+  reason: requested
+- name: resolving-merge-conflicts
+  reason: requested
+- name: retrospective
+  reason: core skill (always on)
+- name: search-first
+  reason: core skill (always on)
+- name: security
+  reason: core skill (always on)
+- name: simplicity-guard
+  reason: core skill (always on)
+- name: skill-creator
+  reason: requested
+- name: subagent-development
+  reason: core skill (always on)
+- name: tdd
+  reason: core skill (always on)
+- name: testing
+  reason: core skill (always on)
+- name: triage
+  reason: requested
+- name: verification
+  reason: core skill (always on)
+- name: wayfinder
+  reason: requested
+- name: web-design-guidelines
+  reason: detected framework:react (package.json)
+- name: wizard
+  reason: requested
+excluded: []
+hooks:
+- config-protection
+- dangerous-commands
+- dependency-lock
+- project-checks
+- secret-scan
+- sensitive-files
+commands:
+  typecheck:
+    run: npm run check
+    evidence: .github/workflows/ci.yml:38 (typecheck + dependency boundaries)
+  test:
+    run: npm run test
+    evidence: package.json scripts.test
+requirements:
+  paths:
+  - ../decoup-specs/specs/mobile
+  - ../decoup-specs/specs/shared
+  - ../decoup-specs/epics
+checks:
+  'on':
+  - pre-delivery
+  timeout: 900
+policy:
+  install_trust:
+  - trusted
+  deny_capabilities: []
+  auto_update: false
+agents:
+- explorer
+- knowledge-curator
+- reviewer

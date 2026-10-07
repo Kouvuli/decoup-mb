@@ -1,0 +1,476 @@
+schema: ai-skill-os/knowledge-graph/v1
+generated_by: ai-skills knowledge discover
+updated_at: '2026-10-07T15:10:32+00:00'
+note: Index for retrieval only. Source files are the truth; follow the evidence.
+sources:
+  .github/workflows/ci.yml: 734ecb1232e9724f3881c68c271c58f342f96ec91fb505f0650f84fedeaccae6
+  assets/rooms/chair.jpg: 25ee3bcb6d541b8cdcdbe2530e0cfc3bade348938e02dfc4655f088a3233f50e
+  assets/rooms/lamp.jpg: db1bfa13679f625f7615cffa827ef4facd7f52e9792fc66bba0a9ece9dcae9b9
+  assets/rooms/table.jpg: 4f7f22293fde6dafe78e7263499f9a551dbca24cc45f5b70a204932c669612aa
+  package-lock.json: 6840c3fc0fdb84ff5f6cd4491e09123dc8eb0cf82d2cde0ae32aa34aec61acc1
+  package.json: d817e3ded3a5dcfd8cac47c62e98c1c93029aa6adde0237459b4238836d53f7b
+  src/app-shell/navigation.ts: 594bcf66e554b7ba773232cbd8fd95f7c6c2c2ca21ba3ed9aebf89260bbc1531
+  src/app/(tabs)/shop.tsx: 32ad7e22510ebc232e5903555d3ee450cb8a58c96037011dc9f01fbab268e53d
+  src/app/_layout.tsx: 706637a7aaba62ddbbf7e7d6fdee3b5a2dfecf1bb165d586cfb329e736fb4e7e
+  src/app/account.tsx: ac425a9a92574cdfa026a959661e8204649011496a584ab231857b6c5f427b0b
+  src/app/index.tsx: 8542d457a04754ea9756b40cd436fa5d979ff602bd52df65ed2c702cde68c87b
+  src/app/listing/[id].tsx: 04bcd0a6542c0fafaec992312ab9c0258e37e0411768162e7229dae782cfc1cf
+  src/app/sign-in.tsx: 3a7aa95fbac9945cdcdc8fdf8229555115cc8ed0e841b30aece1d81b7a0d9beb
+  src/modules/identity/index.ts: 86999c74ef8cdfdfaf1711b6607ddf563a6f4c4e53b5e213834a73eca467fbb6
+  src/modules/identity/internal/access-screen.tsx: a6fa71c6060e2f6f80dec18a09a1a613370c1e4120935a32086837e7f2d4075f
+  src/modules/identity/internal/account-access.test.mjs: f54a82ef0a4afd76d56b27167bd78b87a269c519c24c88e01ebf9758a0b6d05c
+  src/modules/identity/internal/account-access.ts: 7c80c275920ceaf5248a842cb764ac2d5d4bb869e0be57bd4d896a7e735de0db
+  src/modules/identity/internal/demo.test.mjs: 8a96bfe99246567606be22b1456d0929f0976ee37849644192f1ff29a6eadc62
+  src/modules/identity/internal/demo.ts: 68fb1486effc4379a1ef2f106a40d5639421a9ce83c5da696b80497ebff6c198
+  src/modules/identity/internal/identity-client.test.mjs: 5f54fce68dbf58bcca84e1e1ae5938304066247232637f57d8de0f9fef0adb74
+  src/modules/identity/internal/identity-client.ts: daa145bee24647ef82888069f7bba0aca9c6d020a4a49dd7cc2be8019ddc5698
+  src/modules/identity/internal/screens.tsx: 352f87c23fa3e1a77ae47075c3fa21c5242cf9fcff3233a3822a16fd1e5d1cf1
+  src/modules/marketplace/index.ts: d457f269fc967b177976252bcf9b6587c780e347b7028ea4e2d6d138b87509b3
+  src/modules/marketplace/internal/demo.test.mjs: d425b979d696182abe72c2242ff7bdd06336ff52301b526d3ba3039909eefbf7
+  src/modules/marketplace/internal/fixtures.ts: 0432718cec10d4329af8dc512d8b2add43bb94e8e69447f9353d57a0186e39df
+  src/modules/marketplace/internal/listing-client.ts: 79bf1ba38bf67bbca220d39689689f42a0ba2fa9260adc46a61f849a86cba575
+  src/modules/marketplace/internal/listing-data.ts: dc2359be014ec0ec32b6276d4f07f499f7cfd42e2e1cc6c5e101e458d56f7e24
+  src/modules/marketplace/internal/presentation.test.mjs: c5ce988eb8276355377fcc1ae7d15691f7720d457ffb30859e90ec332684d537
+  src/modules/marketplace/internal/screens.tsx: 7a7fb8f59ae7c4c080d51e85449cb2a9d3317905e027661bceef935540960ed3
+  src/shared/ui/components.tsx: 8d1533f59cfc3b1238011f018ad8c131a02c1930aaff131af32973bcca6d3032
+  src/shared/ui/index.ts: c71196bbc0d007df7156513962562705cdb060e16cc211ec3fa879b82436f6e6
+  src/shared/ui/theme.ts: af2d767c57e86c50207ad754a773fcdd382e4ff5ac0d7a55d0ed10dfe98c2fd3
+  tests/app-navigation.test.mjs: 6eeb5bc03822d17f26729828809c1881d1e37bcecb52d88d31f86338c5986346
+  tsconfig.json: ffa7ce477f01575d308f0b789fee1adb8f08b208ad0c0358f64c28d3aa8d1697
+nodes:
+- id: module:assets/rooms/chair.jpg
+  kind: module
+  evidence:
+  - assets/rooms/chair.jpg:1
+- id: module:assets/rooms/lamp.jpg
+  kind: module
+  evidence:
+  - assets/rooms/lamp.jpg:1
+- id: module:assets/rooms/table.jpg
+  kind: module
+  evidence:
+  - assets/rooms/table.jpg:1
+- id: module:src/app-shell/navigation.ts
+  kind: module
+  evidence:
+  - src/app-shell/navigation.ts:1
+- id: module:src/app/(tabs)/shop.tsx
+  kind: module
+  evidence:
+  - src/app/(tabs)/shop.tsx:1
+- id: module:src/app/_layout.tsx
+  kind: module
+  evidence:
+  - src/app/_layout.tsx:1
+- id: module:src/app/account.tsx
+  kind: module
+  evidence:
+  - src/app/account.tsx:1
+- id: module:src/app/index.tsx
+  kind: module
+  evidence:
+  - src/app/index.tsx:1
+- id: module:src/app/listing/[id].tsx
+  kind: module
+  evidence:
+  - src/app/listing/[id].tsx:1
+- id: module:src/app/sign-in.tsx
+  kind: module
+  evidence:
+  - src/app/sign-in.tsx:1
+- id: module:src/modules/identity/index.ts
+  kind: module
+  evidence:
+  - src/modules/identity/index.ts:1
+- id: module:src/modules/identity/internal/access-screen.tsx
+  kind: module
+  evidence:
+  - src/modules/identity/internal/access-screen.tsx:1
+- id: module:src/modules/identity/internal/account-access.test.mjs
+  kind: module
+  evidence:
+  - src/modules/identity/internal/account-access.test.mjs:1
+- id: module:src/modules/identity/internal/account-access.ts
+  kind: module
+  evidence:
+  - src/modules/identity/internal/account-access.ts:1
+- id: module:src/modules/identity/internal/demo.test.mjs
+  kind: module
+  evidence:
+  - src/modules/identity/internal/demo.test.mjs:1
+- id: module:src/modules/identity/internal/demo.ts
+  kind: module
+  evidence:
+  - src/modules/identity/internal/demo.ts:1
+- id: module:src/modules/identity/internal/identity-client.test.mjs
+  kind: module
+  evidence:
+  - src/modules/identity/internal/identity-client.test.mjs:1
+- id: module:src/modules/identity/internal/identity-client.ts
+  kind: module
+  evidence:
+  - src/modules/identity/internal/identity-client.ts:1
+- id: module:src/modules/identity/internal/screens.tsx
+  kind: module
+  evidence:
+  - src/modules/identity/internal/screens.tsx:1
+- id: module:src/modules/marketplace/index.ts
+  kind: module
+  evidence:
+  - src/modules/marketplace/index.ts:1
+- id: module:src/modules/marketplace/internal/demo.test.mjs
+  kind: module
+  evidence:
+  - src/modules/marketplace/internal/demo.test.mjs:1
+- id: module:src/modules/marketplace/internal/fixtures.ts
+  kind: module
+  evidence:
+  - src/modules/marketplace/internal/fixtures.ts:1
+- id: module:src/modules/marketplace/internal/listing-client.ts
+  kind: module
+  evidence:
+  - src/modules/marketplace/internal/listing-client.ts:1
+- id: module:src/modules/marketplace/internal/listing-data.ts
+  kind: module
+  evidence:
+  - src/modules/marketplace/internal/listing-data.ts:1
+- id: module:src/modules/marketplace/internal/presentation.test.mjs
+  kind: module
+  evidence:
+  - src/modules/marketplace/internal/presentation.test.mjs:1
+- id: module:src/modules/marketplace/internal/screens.tsx
+  kind: module
+  evidence:
+  - src/modules/marketplace/internal/screens.tsx:1
+- id: module:src/shared/ui/components.tsx
+  kind: module
+  evidence:
+  - src/shared/ui/components.tsx:1
+- id: module:src/shared/ui/index.ts
+  kind: module
+  evidence:
+  - src/shared/ui/index.ts:1
+- id: module:src/shared/ui/theme.ts
+  kind: module
+  evidence:
+  - src/shared/ui/theme.ts:1
+- id: module:tests/app-navigation.test.mjs
+  kind: module
+  evidence:
+  - tests/app-navigation.test.mjs:1
+- id: project
+  kind: project
+  evidence: []
+- id: tech:ci:github-actions
+  kind: technology
+  evidence:
+  - .github/workflows/ci.yml
+- id: tech:framework:expo
+  kind: technology
+  evidence:
+  - package.json
+- id: tech:framework:react
+  kind: technology
+  evidence:
+  - package.json
+- id: tech:framework:react-native
+  kind: technology
+  evidence:
+  - package.json
+- id: tech:language:javascript
+  kind: technology
+  evidence:
+  - package.json
+- id: tech:language:typescript
+  kind: technology
+  evidence:
+  - tsconfig.json
+- id: tech:pm:npm
+  kind: technology
+  evidence:
+  - package-lock.json
+edges:
+- from: module:src/app/(tabs)/shop.tsx
+  rel: imports
+  to: module:src/modules/marketplace/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/(tabs)/shop.tsx:2
+- from: module:src/app/(tabs)/shop.tsx
+  rel: imports
+  to: module:src/shared/ui/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/(tabs)/shop.tsx:3
+- from: module:src/app/_layout.tsx
+  rel: imports
+  to: module:src/modules/identity/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/_layout.tsx:3
+- from: module:src/app/_layout.tsx
+  rel: imports
+  to: module:src/shared/ui/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/_layout.tsx:4
+- from: module:src/app/account.tsx
+  rel: imports
+  to: module:src/modules/identity/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/account.tsx:2
+- from: module:src/app/account.tsx
+  rel: imports
+  to: module:src/shared/ui/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/account.tsx:3
+- from: module:src/app/index.tsx
+  rel: imports
+  to: module:src/shared/ui/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/index.tsx:3
+- from: module:src/app/listing/[id].tsx
+  rel: imports
+  to: module:src/modules/marketplace/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/listing/[id].tsx:2
+- from: module:src/app/listing/[id].tsx
+  rel: imports
+  to: module:src/shared/ui/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/listing/[id].tsx:3
+- from: module:src/app/sign-in.tsx
+  rel: imports
+  to: module:src/app-shell/navigation.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/sign-in.tsx:2
+- from: module:src/app/sign-in.tsx
+  rel: imports
+  to: module:src/modules/identity/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/sign-in.tsx:3
+- from: module:src/app/sign-in.tsx
+  rel: imports
+  to: module:src/shared/ui/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/app/sign-in.tsx:4
+- from: module:src/modules/identity/index.ts
+  rel: imports
+  to: module:src/modules/identity/internal/access-screen.tsx
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/index.ts:2
+- from: module:src/modules/identity/index.ts
+  rel: imports
+  to: module:src/modules/identity/internal/demo.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/index.ts:3
+- from: module:src/modules/identity/index.ts
+  rel: imports
+  to: module:src/modules/identity/internal/screens.tsx
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/index.ts:1
+- from: module:src/modules/identity/internal/access-screen.tsx
+  rel: imports
+  to: module:src/modules/identity/internal/account-access.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/internal/access-screen.tsx:4
+- from: module:src/modules/identity/internal/access-screen.tsx
+  rel: imports
+  to: module:src/modules/identity/internal/identity-client.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/internal/access-screen.tsx:5
+- from: module:src/modules/identity/internal/access-screen.tsx
+  rel: imports
+  to: module:src/shared/ui/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/internal/access-screen.tsx:3
+- from: module:src/modules/identity/internal/account-access.test.mjs
+  rel: imports
+  to: module:src/modules/identity/internal/account-access.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/internal/account-access.test.mjs:3
+- from: module:src/modules/identity/internal/demo.test.mjs
+  rel: imports
+  to: module:src/modules/identity/internal/demo.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/internal/demo.test.mjs:3
+- from: module:src/modules/identity/internal/identity-client.test.mjs
+  rel: imports
+  to: module:src/modules/identity/internal/identity-client.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/internal/identity-client.test.mjs:3
+- from: module:src/modules/identity/internal/screens.tsx
+  rel: imports
+  to: module:src/modules/identity/internal/demo.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/internal/screens.tsx:4
+- from: module:src/modules/identity/internal/screens.tsx
+  rel: imports
+  to: module:src/modules/identity/internal/identity-client.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/internal/screens.tsx:5
+- from: module:src/modules/identity/internal/screens.tsx
+  rel: imports
+  to: module:src/shared/ui/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/identity/internal/screens.tsx:3
+- from: module:src/modules/marketplace/index.ts
+  rel: imports
+  to: module:src/modules/marketplace/internal/screens.tsx
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/index.ts:1
+- from: module:src/modules/marketplace/internal/demo.test.mjs
+  rel: imports
+  to: module:src/modules/marketplace/internal/listing-client.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/demo.test.mjs:6
+- from: module:src/modules/marketplace/internal/demo.test.mjs
+  rel: imports
+  to: module:src/modules/marketplace/internal/listing-data.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/demo.test.mjs:5
+- from: module:src/modules/marketplace/internal/fixtures.ts
+  rel: imports
+  to: module:assets/rooms/chair.jpg
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/fixtures.ts:7
+- from: module:src/modules/marketplace/internal/fixtures.ts
+  rel: imports
+  to: module:assets/rooms/lamp.jpg
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/fixtures.ts:8
+- from: module:src/modules/marketplace/internal/fixtures.ts
+  rel: imports
+  to: module:assets/rooms/table.jpg
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/fixtures.ts:9
+- from: module:src/modules/marketplace/internal/fixtures.ts
+  rel: imports
+  to: module:src/modules/marketplace/internal/listing-data.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/fixtures.ts:1
+  - src/modules/marketplace/internal/fixtures.ts:3
+  - src/modules/marketplace/internal/fixtures.ts:4
+- from: module:src/modules/marketplace/internal/listing-client.ts
+  rel: imports
+  to: module:src/modules/marketplace/internal/listing-data.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/listing-client.ts:1
+- from: module:src/modules/marketplace/internal/presentation.test.mjs
+  rel: imports
+  to: module:src/modules/marketplace/internal/listing-data.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/presentation.test.mjs:5
+- from: module:src/modules/marketplace/internal/screens.tsx
+  rel: imports
+  to: module:src/modules/marketplace/internal/fixtures.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/screens.tsx:4
+- from: module:src/modules/marketplace/internal/screens.tsx
+  rel: imports
+  to: module:src/modules/marketplace/internal/listing-client.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/screens.tsx:5
+- from: module:src/modules/marketplace/internal/screens.tsx
+  rel: imports
+  to: module:src/shared/ui/index.ts
+  status: CONFIRMED
+  evidence:
+  - src/modules/marketplace/internal/screens.tsx:3
+- from: module:src/shared/ui/components.tsx
+  rel: imports
+  to: module:src/shared/ui/theme.ts
+  status: CONFIRMED
+  evidence:
+  - src/shared/ui/components.tsx:3
+- from: module:src/shared/ui/index.ts
+  rel: imports
+  to: module:src/shared/ui/components.tsx
+  status: CONFIRMED
+  evidence:
+  - src/shared/ui/index.ts:2
+- from: module:src/shared/ui/index.ts
+  rel: imports
+  to: module:src/shared/ui/theme.ts
+  status: CONFIRMED
+  evidence:
+  - src/shared/ui/index.ts:1
+- from: module:tests/app-navigation.test.mjs
+  rel: imports
+  to: module:src/app-shell/navigation.ts
+  status: CONFIRMED
+  evidence:
+  - tests/app-navigation.test.mjs:3
+- from: project
+  rel: uses
+  to: tech:ci:github-actions
+  status: CONFIRMED
+  evidence:
+  - .github/workflows/ci.yml
+- from: project
+  rel: uses
+  to: tech:framework:expo
+  status: CONFIRMED
+  evidence:
+  - package.json
+- from: project
+  rel: uses
+  to: tech:framework:react
+  status: CONFIRMED
+  evidence:
+  - package.json
+- from: project
+  rel: uses
+  to: tech:framework:react-native
+  status: CONFIRMED
+  evidence:
+  - package.json
+- from: project
+  rel: uses
+  to: tech:language:javascript
+  status: CONFIRMED
+  evidence:
+  - package.json
+- from: project
+  rel: uses
+  to: tech:language:typescript
+  status: CONFIRMED
+  evidence:
+  - tsconfig.json
+- from: project
+  rel: uses
+  to: tech:pm:npm
+  status: CONFIRMED
+  evidence:
+  - package-lock.json

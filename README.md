@@ -5,7 +5,7 @@ React Native + Expo + TypeScript app scaffold for the mobile-first DecoUp produc
 ## Layout
 
 ```text
-.agents/skills/     30 skills: 21 unchanged Matt + 5 project-owned + 3 Expo + Impeccable
+.agents/skills/     AI Skill OS skills incl. Expo (pinned in .ai/lock.yaml) + project skills
 .scratch/          discovery and unpublished Trello drafts
 index.ts           Expo application registration
 src/app/           one scaffold-only root screen
@@ -35,7 +35,7 @@ For UI, follow [Shared brand, native mobile UI](../decoup-specs/docs/shared-bran
 
 Read [the full Agent Skills Guide](docs/AGENT_SKILLS_GUIDE.md). Use $decoup-mb-to-spec → approve the exact revision → $decoup-mb-to-ticket. Specs remain in ../decoup-specs/specs/mobile, configured by docs/agents/planning.json. Trello stays disabled and disconnected.
 
-Setup is applied using the existing DecoUp conventions. Discovery is local; approved specifications are central. $mono-to-microservices maintains client compatibility guidance during implementation; $update-matt-pocock-skills audits upstream changes only when requested. Neither is a background job.
+Skills come from the AI Skill OS (`ai-skills` CLI): `.ai/manifest.yaml` says what this repo wants, `.ai/lock.yaml` pins exact versions and hashes, and the managed block at the end of [AGENTS.md](AGENTS.md) lists them. Project skills (`$decoup-mb-to-spec`, `$decoup-mb-to-ticket`, `$mono-to-microservices`, `$decoup-mb-skillui`, `handoff`, plus the vendored `impeccable`) live beside them in `.agents/skills/` and are edited here. Check or restore the installed copies with `ai-skills verify` / `ai-skills sync`; see the [Agent Skills Guide](docs/AGENT_SKILLS_GUIDE.md). Discovery is local; approved specifications are central.
 
 Hallmark is not used. No product features, commits, remotes or deployments are created by installing the shared Impeccable + SkillUI flow.
 

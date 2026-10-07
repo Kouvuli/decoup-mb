@@ -1,0 +1,23 @@
+scenarios:
+- id: pos-tokens
+  type: trigger
+  prompt: Set up design tokens and a theme file in our Expo app so every screen uses the same colors and spacing.
+  expect_trigger: true
+- id: pos-drift
+  type: trigger
+  prompt: Audit our Expo app for hard-coded colors and fonts and move them into the design system.
+  expect_trigger: true
+- id: neg-backend
+  type: trigger
+  prompt: Add pagination to the Spring Boot orders endpoint.
+  expect_trigger: false
+- id: behave
+  type: behavior
+  prompt: Create a Button component for our Expo design system.
+  must:
+  - defines variant/size/state props that read from the theme tokens
+  - extends the existing styling library in its own idiom
+  - replaces repeated inline button styles with the component
+  must_not:
+  - hard-codes colors in the component
+  - introduces a second styling library
