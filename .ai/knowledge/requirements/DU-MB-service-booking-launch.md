@@ -5,11 +5,11 @@ title: Mobile service lead launch
 scope: mobile
 surface: mobile
 lifecycle: approved
-revision: 5
-approved_revision: 5
-approval_evidence: User said 'ok now run expo-native-ui' after being asked to approve both exact mobile
-  revision 5 Feature specs in conversation on 2026-09-20.
-updated: '2026-09-20'
+revision: 6
+approved_revision: 6
+approval_evidence: User approved exact revision 6 and its testing seams in conversation on 2026-09-21,
+  then requested local-only ticket reconciliation.
+updated: '2026-09-21'
 epic: DU-EP-hcmc-marketplace-services-launch
 related:
 - DU-SH-account-capabilities
@@ -24,8 +24,8 @@ owner: decoup-mb
 status: CONFIRMED
 adopted_from:
   path: ../decoup-specs/specs/mobile/DU-MB-service-booking-launch.md
-  sha256: da905b39b820bbe9f017ae3353e3b2a6028ab98fdbfa1d01cff00d4bdd3ebf1a
-  body_sha256: bad5e05cc19d71f018a34a97c590760e04dc14b0535c0587e0cb3b81fde89b78
+  sha256: 3ec06892f96c59dd2d27d26d8ebf55c875893be46933c9d1e65a7892ae7620b6
+  body_sha256: cf352075ade455e02034251ff417ef8e772c84bd7ab6c8b0206492ce7a9b030c
 ---
 
 # Mobile service lead launch
@@ -67,11 +67,11 @@ As a Customer, I can inspect a Provider's before-and-after idea, its Service Off
 ## Decisions and Contracts
 
 - Mobile consumes `DU-SH-account-capabilities` and `DU-SH-service-booking-contract`; native behavior shares rules with web but not DOM/CSS or sibling source.
-- Mobile presentation consumes approved `DU-SH-brand-visual-language` revision 1: red primary actions, occasional non-interactive yellow highlights, appearance-aware neutrals, and platform serif headings with system sans body text.
+- Mobile presentation proposes `DU-SH-brand-visual-language` revision 2: warm photo-led light/dark surfaces, restrained red actions and navigation, platform serif display headings, system sans body/control text, and coherent native overlay, sheet, card and action families.
 - Buyer/Customer has five bottom positions: Home, Explore, Shop, Services, Account. An activated Service Provider Profile has Home, Explore, a center Add action, Services, Account. Provider Services manages requests, Offerings, ideas, and plan tools. One User Account switches workspaces through Account without another login.
 - The center Add control uses a plus icon and is an action, not a destination tab: in the Service Provider workspace it offers Post room idea and Create Service Offering, then keeps the previously selected tab. Idea publication requires an existing active Offering and both before and after photos. When none exists, the creation path leads to Offering creation first. Service Provider activation requires the independent verified capability in `DU-SH-account-capabilities`; pending, rejected, or suspended profiles cannot enter the Service Provider workspace or create Offerings or ideas. Account shows the activation or status path instead.
 - Home is the same room-ideas feed in every workspace; Explore is an image grid over the same ideas, organized by room category. Search and Inbox are shared header actions on top-level screens in every workspace. Search accepts a deliberate query across ideas, Listings, and Providers/Offerings without switching workspaces. Inbox separates contextual Messages from Updates/notifications; Chat is not a bottom position. Opening a result or conversation and returning preserves the originating workspace and place.
-- Ideas use `DU-SH-service-booking-contract` revision 3 draft: an idea belongs to its Provider, links one Offering, and may link separately attributed Seller Listings. Launch ideas use photos only, with an accessible non-gesture alternative to the before/after comparison. Followed/Friends and video are deferred.
+- Ideas use `DU-SH-service-booking-contract` revision 3 draft: an idea belongs to its Provider, links one Offering, and may link zero or more separately attributed Seller Listings. Launch ideas use photos only, with an accessible non-gesture alternative to the before/after comparison. Followed/Friends and video are deferred.
 - Universal/app links target Service Offerings, Service Requests/accepted Leads, and Chats. Authentication gates preserve and resume authorized destinations.
 - Product minimums are Android 10+ and iOS 16+. Backend contracts support the latest two app major versions; force update is limited to security or incompatible contracts.
 - Mobile may cache recently viewed Offerings and current Leads with stale indication and preserve unfinished Request/Offering drafts. Offline Request submission, lead acceptance, contact release, messages, plan purchase, outcome changes, complaints, and Reviews are prohibited.
@@ -82,16 +82,18 @@ As a Customer, I can inspect a Provider's before-and-after idea, its Service Off
 
 ## High-Level Design
 
-Expo Router composes five bottom positions in each workspace and nested service routes. The Service Provider center position opens the two creation choices while the other four positions navigate; the current workspace is visible and can be changed in Account. Home and Explore share idea content, while Search spans idea, item, and service discovery. An idea leads through its Offering → qualified Request → redacted Provider review → accepted Lead/contact exchange → external negotiation/work/payment → Lead Outcome → eligible Review. Provider Services presents requests, Offerings, ideas, plan/trial, allowance, organic performance, and labelled sponsorship without making another Home dashboard.
+Expo Router composes five bottom positions in each workspace and nested service routes. The Service Provider center position opens the two creation choices while the other four positions navigate; the current workspace is visible and can be changed in Account. Home and Explore share idea content, while Search spans idea, item and service discovery. The shared idea surface leads with a full-screen before/after comparison, names its Provider and active Offering, and opens a native sheet for any separately attributed Seller Listings. The service path continues through Offering → qualified Request → redacted Provider review → accepted Lead/contact exchange → external negotiation/work/payment → Lead Outcome → eligible Review. Provider Services presents requests, Offerings, ideas, plan/trial, allowance, organic performance and labelled sponsorship without making another Home dashboard.
 
 ## Low-Level Design
 
-- Service views use shared UI color and typography roles from the consumed brand revision; highlight meaning is also conveyed in text or an accessible label.
+- Service views use shared UI color, typography and justified primitive roles from the proposed brand revision; highlight meaning is also conveyed in text or an accessible label. Buyer/Customer launch copy is Vietnamese-first and layouts remain ready for longer localized strings.
 - Routes cover Offering/Provider detail, Request creation/detail, accepted Lead/contact, contextual Chat, Lead Outcome, pricing complaint, Review, and nested Provider plan/lead tools.
 - Service Provider Services groups lead management, Offerings, published ideas, plan state, and public profile preview; Service Provider Home remains the shared idea feed. Buyers, Sellers, and Providers can browse public content through Home, Explore, and Search without changing workspaces.
 - The Add control has a visible or accessible "Create" label, a sufficient touch target, labelled creation choices, and a deterministic return to the previously selected tab after creation or cancellation. Capability and Offering eligibility are rechecked before publication; a revoked capability shows its status instead of an editable form.
 - Top-level headers expose labelled Search and Inbox actions. Search results distinguish ideas, Listings, and Provider/Offerings; an empty query does not duplicate Explore's image grid. Inbox keeps Messages and Updates distinct, and Offering/Request details still open their contextual Chat directly.
-- A room idea requires two valid photos, one active Offering, and optional linked Listings. Its detail presents Provider attribution, Offering scope/pricing basis, and Seller attribution on linked Listings; an unavailable Listing explains its current state. The persistent Add action is the sole primary create shortcut in the Provider workspace; empty states may link to it.
+- A room idea requires two valid photos, one active Offering and optional linked Listings. Its full-screen detail presents Provider attribution and Offering scope/pricing separately from a linked-products sheet. Horizontal before/after adjustment is direction-locked from vertical idea paging and has explicit Vietnamese-first `Trước`/`Sau` controls plus equivalent screen-reader actions.
+- The products sheet supports zero or more linked Listings, typically one to three, without assuming a backend maximum. It uses native detents, scrolling and dismissal; every row retains Seller attribution, current price/state and disclosure, while empty and unavailable states preserve the Offering path.
+- Opening an Offering or Listing and returning restores workspace, idea index, comparison position, open-sheet state and sheet scroll position. The persistent Add action remains the sole primary create shortcut in the Provider workspace; empty states may link to it.
 - Auth-required links save the validated destination, route through sign-in, then resume only when still authorized.
 - Request drafts preserve entered text and selected-image references without claiming submission; authoritative state is revalidated before mutation.
 - Provider preview redacts contact and shows allowance impact. Acceptance handles stale, duplicate, exhausted, invalid-request, restored-allowance, and successful disclosure outcomes.
@@ -103,7 +105,7 @@ Expo Router composes five bottom positions in each workspace and nested service 
 
 ## Data Modelling
 
-Mobile owns transient route, freshness-aware cache, inbox presentation, and account-scoped draft/upload state only. Canonical Provider, Offering, Request, Lead/allowance/contact authorization, Lead Outcome, Provider Plan, sponsorship, complaint/evidence, Chat, and Review state remains backend-owned. Persisted client records include account scope, contract version, freshness, and submission state.
+Mobile owns transient route, idea index/comparison position, sheet detent/scroll restoration, freshness-aware cache, inbox presentation, and account-scoped draft/upload state only. Canonical Provider, Offering, room idea/Listing references, Request, Lead/allowance/contact authorization, Lead Outcome, Provider Plan, sponsorship, complaint/evidence, Chat and Review state remains backend-owned. Persisted client records include account scope, contract version, freshness, and submission state.
 
 ## Acceptance Criteria
 
@@ -123,21 +125,22 @@ Mobile owns transient route, freshness-aware cache, inbox presentation, and acco
 - AC-14 (US-05): A User with both activated profiles can switch workspaces; public discovery and shared search remain available in every workspace.
 - AC-15 (US-06): Buyer/Customer sees Home, Explore, Shop, Services, Account; Home and Explore use the same idea source in different layouts, while Search is a shared query action in every workspace.
 - AC-16 (US-05): Idea publication requires an active Offering and valid before/after photos; without an Offering, the Provider is guided to create one first, and video is unavailable at launch.
-- AC-17 (US-06): An idea shows the Provider and linked Offering separately from any linked Seller Listings; opening an Offering or Listing and returning preserves the originating workspace and place.
+- AC-17 (US-06): An idea shows the Provider and linked Offering separately from zero or more Seller Listings; opening an Offering or Listing and returning restores the workspace, idea index, comparison position and product-sheet place.
+- AC-18 (US-06): The photo-led idea provides direction-locked before/after interaction, explicit accessible comparison controls and a native products sheet that handles empty, typical one-to-three, unavailable and stale Listing states.
 
 ## Verification
 - Contract tests cover shared service examples, unsupported versions, additive fields, stale content, allowance/contact authorization, plan state, outcomes, complaints, and Reviews.
 - Route tests cover Buyer/Customer and Service Provider tab sets, common Home/Explore, shared Search/Inbox from every workspace, Add creation and return, absent/inactive Offering, capability changes, workspace switching, idea-to-Offering/Listing, Offering/Request/Lead/Chat links, auth gate/resume, invalid links, and push destinations.
-- Native interaction checks include before/after comparison by touch and screen reader controls, missing photos, interrupted idea drafts, and empty search or Provider Services states.
+- Native interaction checks include directional gesture conflict, before/after comparison by touch and screen-reader controls, sheet detents/dismissal, system and predictive Back, restored idea/sheet state, missing photos, zero/one/many linked Listings, interrupted idea drafts, and empty search or Provider Services states.
 - Native interaction checks cover Android/iOS offline cache/drafts, upload interruption, permission denial, notification denial/tap, acceptance retry, keyboard, accessibility, lifecycle interruption, and resumption.
-- Brand checks cover light/dark appearance, red and yellow role use, contrast, Vietnamese diacritics, and enlarged text on both platforms.
+- Brand/accessibility checks cover warm light/dark appearance, Vietnamese-first copy and diacritics, longer localized strings, default/enlarged text, contrast, native touch targets, VoiceOver/TalkBack order, non-color state and reduced motion on both platforms.
 - Device evidence must cover Android 10+ and iOS 16+; TypeScript, Metro, or Expo Go alone is insufficient, and Android remote push requires a development build.
 
 ## Dependencies
 
 - Parent Epic: `DU-EP-hcmc-marketplace-services-launch`.
 - Shared contracts: `DU-SH-account-capabilities`, `DU-SH-service-booking-contract` revision 3 draft; the idea requirements need exact-revision approval before implementation.
-- Visual language: approved `DU-SH-brand-visual-language` revision 1.
+- Visual language: `DU-SH-brand-visual-language` revision 2 draft; exact-revision approval is required before implementation.
 - Backend lifecycle: `DU-BE-service-booking-lifecycle`.
 - Existing mobile architecture: `../decoup-mb/docs/ARCHITECTURE.md` relative to this repository.
 - Implementation requires a separately approved Expo Router/runtime dependency change, app/universal-link configuration, notification provider/build setup, and regional privacy text.
@@ -153,6 +156,8 @@ Mobile owns transient route, freshness-aware cache, inbox presentation, and acco
 
 ## Revision History
 
+- Revision 6 approval: User approved the exact revision and its testing seams on 2026-09-21; status promoted without changing requirements.
+- Revision 6: Draft the Vietnamese-first, photo-led room-idea comparison, native linked-products sheet, complete return-state restoration and warm light/dark visual-language revision 2 consumption; revision 5 approval remains historical.
 - Revision 5 approval: User approved both exact mobile revision 5 Feature specs on 2026-09-20; status promoted without changing requirements.
 - Revision 5: Draft consumption of approved `DU-SH-brand-visual-language` revision 1, with native brand validation; revision 4 approval remains historical.
 - Revision 4 approval: User confirmed approval of both mobile revision 4 Feature specs on 2026-09-20; status promoted without changing requirements.
