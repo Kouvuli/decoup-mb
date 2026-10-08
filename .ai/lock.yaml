@@ -1,7 +1,7 @@
 schema: ai-skill-os/lock/v1
-generated_at: '2026-10-08T02:27:17+00:00'
+generated_at: '2026-10-08T16:37:16+00:00'
 skill_os:
-  commit: f41e5db99c47ec99bc9e078831a7dac92f2999a5
+  commit: b7863149b9bfe1adecb4e9f4d0d603fce01e2e45
 skills:
   acceptance-criteria:
     version: 1.1.0
@@ -165,6 +165,15 @@ skills:
       commit: d0075ffa09928f1edb3e7ac4f5af07586d4b344d
       path: plugins/expo/skills/expo-overview
     provenance: modified
+    license: MIT
+    trust: trusted
+    requested_by: manifest
+  finish-branch:
+    version: 1.0.0
+    content_hash: sha256:fd61eaade4a50a6858570a5b9bd401cf58037d843ea1aae902e425ca717768ff
+    source:
+      type: builtin
+    provenance: inspired
     license: MIT
     trust: trusted
     requested_by: manifest
@@ -409,6 +418,15 @@ skills:
     license: MIT
     trust: trusted
     requested_by: manifest
+  work-branch:
+    version: 1.0.0
+    content_hash: sha256:7997bf7e3d54c230955aea76a6b4208df06d6cccc592ecfe5b38d03cc58c178d
+    source:
+      type: builtin
+    provenance: original
+    license: MIT
+    trust: trusted
+    requested_by: manifest
 agents:
   explorer:
     version: 1.0.0
@@ -438,6 +456,7 @@ materialized:
   - expo-design-system
   - expo-native-ui
   - expo-overview
+  - finish-branch
   - frontend-design
   - frontend-testing
   - implementation
@@ -466,6 +485,7 @@ materialized:
   - wayfinder
   - web-design-guidelines
   - wizard
+  - work-branch
 hooks:
   runner: sha256:ddb349ad3e8e3e0eae0967f309beaa7b8b22c4079782d7ba0c329111124cc471
   hooks:

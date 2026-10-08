@@ -38,6 +38,7 @@ stages:
   skills:
   - planning
   - subagent-development
+  - work-branch
   - decoup-mb-to-ticket
 - id: build
   title: 4 · Build
@@ -71,6 +72,7 @@ stages:
   summary: Deliver, keep docs and knowledge true, learn from rework.
   skills:
   - delivery
+  - finish-branch
   - resolving-merge-conflicts
   - documentation
   - knowledge-update
@@ -287,6 +289,8 @@ next:
   architecture-diff:
   - code-review
   delivery:
+  - knowledge-update
+  finish-branch:
   - knowledge-update
   resolving-merge-conflicts:
   - verification

@@ -89,6 +89,10 @@ skills:
   reason: requested
 - name: next-step
   reason: added by user
+- name: work-branch
+  reason: added by user
+- name: finish-branch
+  reason: added by user
 excluded: []
 hooks:
 - config-protection
