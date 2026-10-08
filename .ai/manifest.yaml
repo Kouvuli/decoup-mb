@@ -87,6 +87,8 @@ skills:
   reason: detected framework:react (package.json)
 - name: wizard
   reason: requested
+- name: next-step
+  reason: added by user
 excluded: []
 hooks:
 - config-protection

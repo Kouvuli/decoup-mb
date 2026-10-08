@@ -1,7 +1,7 @@
 schema: ai-skill-os/lock/v1
-generated_at: '2026-10-07T16:42:31+00:00'
+generated_at: '2026-10-08T02:27:17+00:00'
 skill_os:
-  commit: 67ebd9fa45f0898e1377c8a7f62aff5a92b1ed59
+  commit: f41e5db99c47ec99bc9e078831a7dac92f2999a5
 skills:
   acceptance-criteria:
     version: 1.1.0
@@ -222,6 +222,15 @@ skills:
     license: MIT
     trust: trusted
     requested_by: manifest
+  next-step:
+    version: 1.0.0
+    content_hash: sha256:6cae0572b217d846338bb66c13577f9ca273d784e273b4716e077a8fd1665942
+    source:
+      type: builtin
+    provenance: original
+    license: MIT
+    trust: trusted
+    requested_by: manifest
   performance:
     version: 1.0.0
     content_hash: sha256:9bd8eeaa92c438ccdfd04e0acc1b27d49356d9979f97749462301e784ce0b409
@@ -435,6 +444,7 @@ materialized:
   - knowledge-first
   - knowledge-update
   - mobile-engineering
+  - next-step
   - performance
   - planning
   - react

@@ -5,6 +5,7 @@ stages:
   title: 1 · Orient
   summary: Find what already exists before deciding anything.
   skills:
+  - next-step
   - knowledge-first
   - search-first
   - research
@@ -77,6 +78,10 @@ stages:
   - skill-creator
   - mono-to-microservices
 situations:
+- need: I don't know what to do next / which skill now
+  skills:
+  - next-step
+  after: the skill it recommends
 - need: I have a rough idea and don't know the best approach
   skills:
   - brainstorm
@@ -200,6 +205,8 @@ flows:
   note: SkillUI evidence feeds Impeccable; it is not native code or an approved brand decision. Browser
     screenshots and Metro exports do not prove native behaviour.
 next:
+  next-step:
+  - knowledge-first
   knowledge-first:
   - brainstorm
   - debugging
