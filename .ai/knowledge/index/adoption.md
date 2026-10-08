@@ -4,25 +4,59 @@ status: CONFIRMED
 generated_by: ai-skills adopt
 evidence:
 - path: .ai/knowledge/requirements/DU-EP-hcmc-marketplace-services-launch.md
+- path: .ai/knowledge/requirements/DU-MB-account-capabilities.md
 - path: .ai/knowledge/requirements/DU-MB-marketplace-launch.md
 - path: .ai/knowledge/requirements/DU-MB-service-booking-launch.md
 - path: .ai/knowledge/requirements/DU-SH-account-capabilities.md
 - path: .ai/knowledge/requirements/DU-SH-brand-visual-language.md
 - path: .ai/knowledge/requirements/DU-SH-marketplace-transaction-contract.md
 - path: .ai/knowledge/requirements/DU-SH-service-booking-contract.md
+- path: .ai/knowledge/work/DU-MB-account-capabilities-T01.md
+- path: .ai/knowledge/work/DU-MB-account-capabilities-T02.md
+- path: .ai/knowledge/work/DU-MB-account-capabilities-T03.md
+- path: .ai/knowledge/work/DU-MB-account-capabilities-T04.md
+- path: .ai/knowledge/work/DU-MB-brand-visual-language-T01.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T01.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T02.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T03.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T04.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T05.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T06.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T07.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T08.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T09.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T10.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T11.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T12.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T13.md
+- path: .ai/knowledge/work/DU-MB-marketplace-launch-T14.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T01.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T02.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T03.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T04.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T05.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T06.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T07.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T08.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T09.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T10.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T11.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T12.md
+- path: .ai/knowledge/work/DU-MB-service-booking-launch-T13.md
 ---
 # What `ai-skills adopt` brought into the Skill OS layout
 
-Last run 2026-10-07T16:43:14+00:00.
+Last run 2026-10-08T16:08:22+00:00.
 
 ## Converted
 
-- nothing new
+- update: `.ai/knowledge/requirements/DU-SH-brand-visual-language.md` <- `../decoup-specs/specs/shared/DU-SH-brand-visual-language.md`
 
 ## Unchanged
 
-- DU-MB-marketplace-launch.md: unchanged since adoption
-- DU-MB-service-booking-launch.md: unchanged since adoption
+- DU-SH-account-capabilities.md: reference already pinned to the owner's current copy
+- DU-SH-marketplace-transaction-contract.md: reference already pinned to the owner's current copy
+- DU-SH-service-booking-contract.md: reference already pinned to the owner's current copy
 
 ## Kept in place
 

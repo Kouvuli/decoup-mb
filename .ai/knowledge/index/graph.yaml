@@ -1,14 +1,47 @@
 schema: ai-skill-os/knowledge-graph/v1
 generated_by: ai-skills knowledge discover
-updated_at: '2026-10-07T16:51:22+00:00'
+updated_at: '2026-10-08T16:19:16+00:00'
 note: Index for retrieval only. Source files are the truth; follow the evidence.
 sources:
-  .ai/knowledge/requirements/DU-MB-marketplace-launch.md: ee02bc5fd77bedff3cf88a04bbfa591690040fe76cab584bbacacb2850cd3754
-  .ai/knowledge/requirements/DU-MB-service-booking-launch.md: b8db56a9ee72a74b58f4c54607f49dc97455aea50412905a80e11457952caaae
+  .ai/knowledge/requirements/DU-MB-account-capabilities.md: fa8414a2f39589ca1350f043a8ec1cf032cfd5016dc8c8144f4ec3c59a997e44
+  .ai/knowledge/requirements/DU-MB-marketplace-launch.md: 445b9cdc70a667eaff2996afdbf848748141958e4a2056e69a87fc3377da4fcb
+  .ai/knowledge/requirements/DU-MB-service-booking-launch.md: cebd2688712cbb8240a26104a52f67853009ca59efc3a55bc2d914851ef8f3d6
   .ai/knowledge/requirements/DU-SH-account-capabilities.md: b10cd4bd39f956f83b1cfb75b003838fd412f99ad48d59959cdb66bfabf011e4
-  .ai/knowledge/requirements/DU-SH-brand-visual-language.md: f61aa9c6b763475d1faed13de3620370b2bff71223af2e3325acbf1ce45e373e
+  .ai/knowledge/requirements/DU-SH-brand-visual-language.md: 0ac7aa31989c1ddfefffd71a4d71c89f48e781344896619e1e15916123421136
   .ai/knowledge/requirements/DU-SH-marketplace-transaction-contract.md: 9230d0adec50d1b0f205c31ea0cb9364ebfa204fe434a1e77b338afe475e4751
   .ai/knowledge/requirements/DU-SH-service-booking-contract.md: 59c9211c87e2534d41daf584070f9497e595ae5f4ff183e67389a5b92ddb26fd
+  .ai/knowledge/work/DU-MB-account-capabilities-T01.md: a2caeddc92480714be2f955fe289f116b1de5b2904285446daff45474c2fb507
+  .ai/knowledge/work/DU-MB-account-capabilities-T02.md: 93033ac8927560e486918b72302d3d5e11aacec434b5aa7c546614dc81fa6e12
+  .ai/knowledge/work/DU-MB-account-capabilities-T03.md: 061ad88a36523fa4aa13ded477b891d2cd2779933730946520ad42a3510611ef
+  .ai/knowledge/work/DU-MB-account-capabilities-T04.md: 18c32035605de2979cc6111417b3622f7f53c2d1149c7025cfc77e2c688998f7
+  .ai/knowledge/work/DU-MB-brand-visual-language-T01.md: a28f7c5e186cae3e76e3af8653ae7f6ffd496ddddaf6de57e43cb5982dfd20ce
+  .ai/knowledge/work/DU-MB-marketplace-launch-T01.md: 630691b7bb18590bc338540f0e75ef641a165742b2753b34fc2761866aea3991
+  .ai/knowledge/work/DU-MB-marketplace-launch-T02.md: f61e5e3135f00a4dfda1c708ca8ec9eaab1d977ef0159a79d2b7c26b4290f7ef
+  .ai/knowledge/work/DU-MB-marketplace-launch-T03.md: 0ee26e4216b4f5c1d518c16b113e444bb727823f5f75d9b78c9ee397c95de324
+  .ai/knowledge/work/DU-MB-marketplace-launch-T04.md: 0ed2a5af99d916433497a680a2487b388dd4f96b132b74663688df83143415b1
+  .ai/knowledge/work/DU-MB-marketplace-launch-T05.md: e78031bea73529304770cb5bcc0e5b0a99aba599436833d4aa1c520cb4bfa357
+  .ai/knowledge/work/DU-MB-marketplace-launch-T06.md: 943ee717710c8d284ef0a2aa3ed3486e65c6eed5c72a08174eda1f9b7f6dc750
+  .ai/knowledge/work/DU-MB-marketplace-launch-T07.md: dd4f8b7e6042b37d5ac0eb40b974d10c7d42e8c6a0604a0689bca0d1f8e88c7e
+  .ai/knowledge/work/DU-MB-marketplace-launch-T08.md: 0ed8fcde514d34740cc31ce04297c8faeddee60cd5f8cb66808ddce983e64410
+  .ai/knowledge/work/DU-MB-marketplace-launch-T09.md: 94bdf5f319dd59883ea2892400b02d8d12319ec626ed04f5b89b9706038e5328
+  .ai/knowledge/work/DU-MB-marketplace-launch-T10.md: d1c65ea57584388d513b1a0898e4e426200ce55cadd919966cc7f2403f367691
+  .ai/knowledge/work/DU-MB-marketplace-launch-T11.md: 28dd9541da99fb1c53bb4723e246f58c8f41e3f9697d6dba0171a720f0568335
+  .ai/knowledge/work/DU-MB-marketplace-launch-T12.md: fbb26ace4d40f341f4493aa41dcc07737a297afc6735151236e8a9182154f42e
+  .ai/knowledge/work/DU-MB-marketplace-launch-T13.md: 319cf8804344611614345438f4d6fb6f44a5e037c8b97beb6432b72eeb5711a2
+  .ai/knowledge/work/DU-MB-marketplace-launch-T14.md: dc1d3e705baa10b138c85f7666b9e78b32a2aab6d6e171a11c7922369b0bbf1a
+  .ai/knowledge/work/DU-MB-service-booking-launch-T01.md: 9edf85a7fecd3ea7cbccc003a5101ade1ab76ae58bfae39eaf73ac8749fcc9e7
+  .ai/knowledge/work/DU-MB-service-booking-launch-T02.md: c4857d493309438fd842e8827961e64b653e0e4ca31373ac11d99b7afde19216
+  .ai/knowledge/work/DU-MB-service-booking-launch-T03.md: 59f8d7ca1baf01cf6dbc7f49bbd37dc67162d0288fa6edd4604cc18f9bb11e81
+  .ai/knowledge/work/DU-MB-service-booking-launch-T04.md: 14a1c8c26ba7c4c9b7e7d15c05082a2eb4c9c161f174420224c010c3ed016884
+  .ai/knowledge/work/DU-MB-service-booking-launch-T05.md: 92b49e9659a0eedeb0794fa159e35eb73aec597966141cbde1645d96e9129f96
+  .ai/knowledge/work/DU-MB-service-booking-launch-T06.md: b1a978996b959495234481ce35097b57892de00fec8139e1dacb28e84446eff7
+  .ai/knowledge/work/DU-MB-service-booking-launch-T07.md: 7a56d96fdda9debd8b20dba461bac928d3c63bb126f7876f219ef3d86505883f
+  .ai/knowledge/work/DU-MB-service-booking-launch-T08.md: bb152a86d9e0fd8b5008b7f77638aa9ce5db1c4fb81817714174e965f8f0c759
+  .ai/knowledge/work/DU-MB-service-booking-launch-T09.md: b041a1dbcdcd3dae33405fa7d05c5b9adf7cc95e66164e5621c4b981883bc179
+  .ai/knowledge/work/DU-MB-service-booking-launch-T10.md: a59ef7186e6646785009a4d7cb8e8d2929a2989650f451ba616fd33828361247
+  .ai/knowledge/work/DU-MB-service-booking-launch-T11.md: abc4ae87853d5faa4771a71f6461831bef5575acf0618148ab0496b7778b2642
+  .ai/knowledge/work/DU-MB-service-booking-launch-T12.md: cf31b89740ea5e9f7d1c30989b1a5f292ecd2dc8ebb509cd616681d6d45897a3
+  .ai/knowledge/work/DU-MB-service-booking-launch-T13.md: 7a588470c590dac0bd49f7ab42e77d518755991e92a5226fc6ae03f7a5bd830e
   .github/workflows/ci.yml: 734ecb1232e9724f3881c68c271c58f342f96ec91fb505f0650f84fedeaccae6
   assets/rooms/chair.jpg: 25ee3bcb6d541b8cdcdbe2530e0cfc3bade348938e02dfc4655f088a3233f50e
   assets/rooms/lamp.jpg: db1bfa13679f625f7615cffa827ef4facd7f52e9792fc66bba0a9ece9dcae9b9
@@ -44,17 +77,79 @@ sources:
   tests/app-navigation.test.mjs: 6eeb5bc03822d17f26729828809c1881d1e37bcecb52d88d31f86338c5986346
   tsconfig.json: ffa7ce477f01575d308f0b789fee1adb8f08b208ad0c0358f64c28d3aa8d1697
 nodes:
+- id: criterion:DU-MB-account-capabilities/AC-01
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  text: Public discovery remains available while signed out, and a new account is created only after successful
+    phone OTP and explicit 18+ confirmation without collecting a birth date.
+- id: criterion:DU-MB-account-capabilities/AC-02
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  text: One non-enumerating phone entry flow uses an explicit country code defaulting to `+84` and presents
+    backend-authorized OTP cooldown, expiry, replay, rate-limit, offline, and failure states.
+- id: criterion:DU-MB-account-capabilities/AC-03
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  text: A phone-verified Buyer/Customer may defer email, but Seller or Service Provider activation requires
+    verified phone and email; recovery verifies email and a replacement phone, revokes previous sessions
+- id: criterion:DU-MB-account-capabilities/AC-04
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  text: One account session survives app restart through protected storage until logout, expiry, or revocation;
+    private state is hidden while authority is unresolved and logout clears account-scoped client da
+- id: criterion:DU-MB-account-capabilities/AC-05
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  text: Authentication preserves at most one validated destination, reauthorizes it after success, and
+    explains a safe fallback when it is invalid, expired, or denied.
+- id: criterion:DU-MB-account-capabilities/AC-06
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  text: Seller and Service Provider activation show separate policy-driven evidence requirements, drafts,
+    submissions, and outcomes under the same User Account.
+- id: criterion:DU-MB-account-capabilities/AC-07
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  text: Evidence selection/upload supports interruption and retry, preserves only account-scoped form
+    data and completed-upload references, and does not retain raw evidence locally after successful upload.
+- id: criterion:DU-MB-account-capabilities/AC-08
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  text: Each Profile independently presents not-started, draft, submitted, more-information-required,
+    activated, rejected, suspended, and applicable appeal states with the backend-authorized next action.
+- id: criterion:DU-MB-account-capabilities/AC-09
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  text: Public Seller and Provider trust remain distinguishable, omit private or internal moderation evidence,
+    and never imply that verification guarantees quality.
+- id: criterion:DU-MB-account-capabilities/AC-10
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  text: OTP, recovery, activation, upload, resubmission, and appeal require authoritative online confirmation;
+    an offline or interrupted attempt never appears successful.
 - id: criterion:DU-MB-marketplace-launch/AC-01
   kind: criterion
   evidence:
   - .ai/knowledge/requirements/DU-MB-marketplace-launch.md
-  text: Mobile presents the shared Listing/Seller contract with native accessibility and explicit freshness.
+  text: Mobile presents image, title, current price/state, Seller trust, condition, stock, fulfillment
+    and explicit freshness with native accessibility.
 - id: criterion:DU-MB-marketplace-launch/AC-02
   kind: criterion
   evidence:
   - .ai/knowledge/requirements/DU-MB-marketplace-launch.md
-  text: Price Offer appears only when eligible; Order placement handles stale/cross-Seller/unavailable
-    commitments without duplicate creation.
+  text: '`Mua ngay` and `Trả giá` appear only when Order and Price Offer actions are independently eligible;
+    authentication, stale, cross-Seller and unavailable commitments are revalidated without duplicate
+    cr'
 - id: criterion:DU-MB-marketplace-launch/AC-03
   kind: criterion
   evidence:
@@ -125,7 +220,13 @@ nodes:
   evidence:
   - .ai/knowledge/requirements/DU-MB-marketplace-launch.md
   text: An idea's linked Listing opens with its Seller attribution and current marketplace state, and
-    Back returns to the originating workspace and place.
+    Back restores the originating workspace, idea index, comparison position and product-sheet place.
+- id: criterion:DU-MB-marketplace-launch/AC-15
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-marketplace-launch.md
+  text: A photo-led idea opens an accessible native products sheet for zero or more separately attributed
+    Seller Listings, typically one to three, without confusing the Provider or Offering with a Seller.
 - id: criterion:DU-MB-service-booking-launch/AC-01
   kind: criterion
   evidence:
@@ -226,8 +327,14 @@ nodes:
   kind: criterion
   evidence:
   - .ai/knowledge/requirements/DU-MB-service-booking-launch.md
-  text: An idea shows the Provider and linked Offering separately from any linked Seller Listings; opening
-    an Offering or Listing and returning preserves the originating workspace and place.
+  text: An idea shows the Provider and linked Offering separately from zero or more Seller Listings; opening
+    an Offering or Listing and returning restores the workspace, idea index, comparison position and pr
+- id: criterion:DU-MB-service-booking-launch/AC-18
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-service-booking-launch.md
+  text: The photo-led idea provides direction-locked before/after interaction, explicit accessible comparison
+    controls and a native products sheet that handles empty, typical one-to-three, unavailable and sta
 - id: criterion:DU-SH-account-capabilities/AC-01
   kind: criterion
   evidence:
@@ -278,14 +385,15 @@ nodes:
   kind: criterion
   evidence:
   - .ai/knowledge/requirements/DU-SH-brand-visual-language.md
-  text: The draft identifies each color role and both appearance values, including yellow highlights that
-    never replace red actions or convey meaning by color alone.
+  text: The draft identifies each warm color role and both appearance values, including yellow highlights
+    that never replace red actions or convey meaning by color alone.
 - id: criterion:DU-SH-brand-visual-language/AC-02
   kind: criterion
   evidence:
   - .ai/knowledge/requirements/DU-SH-brand-visual-language.md
-  text: On the mobile scaffold, role colors update with appearance; normal text has at least `4.5:1` contrast,
-    large text and meaningful graphical controls at least `3:1`, and highlighted text remains legible
+  text: On approved mobile surfaces, role colors update with appearance; normal text has at least `4.5:1`
+    contrast, large text and meaningful graphical controls at least `3:1`, and highlighted text remains
+    le
 - id: criterion:DU-SH-brand-visual-language/AC-03
   kind: criterion
   evidence:
@@ -296,8 +404,14 @@ nodes:
   kind: criterion
   evidence:
   - .ai/knowledge/requirements/DU-SH-brand-visual-language.md
-  text: The theme is exported only through `src/shared/ui/index.ts`; no font, logo, product screen, navigation
-    system, or runtime package is added for this Feature.
+  text: Theme roles and justified shared primitives export only through `src/shared/ui/index.ts`; no screenshot-derived
+    logo, copied reference asset, sibling source import or competing theme/component tree is
+- id: criterion:DU-SH-brand-visual-language/AC-05
+  kind: criterion
+  evidence:
+  - .ai/knowledge/requirements/DU-SH-brand-visual-language.md
+  text: Repeated photo controls, sheets, Listing rows/cards, actions and navigation states use one coherent
+    component language while retaining iOS and Android semantics, touch targets, focus behavior and redu
 - id: criterion:DU-SH-marketplace-transaction-contract/AC-01
   kind: criterion
   evidence:
@@ -440,6 +554,14 @@ nodes:
 - id: feature:DU-FE-service-booking-launch
   kind: feature
   evidence: []
+- id: feature:DU-MB-account-capabilities
+  kind: feature
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  title: Mobile account access and capabilities
+  lifecycle: approved
+  owner: decoup-mb
+  reference: false
 - id: feature:DU-MB-marketplace-launch
   kind: feature
   evidence:
@@ -611,6 +733,26 @@ nodes:
 - id: project
   kind: project
   evidence: []
+- id: story:DU-MB-account-capabilities/US-01
+  kind: story
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  title: Enter with one account
+- id: story:DU-MB-account-capabilities/US-02
+  kind: story
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  title: Recover and resume safely
+- id: story:DU-MB-account-capabilities/US-03
+  kind: story
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  title: Activate capabilities independently
+- id: story:DU-MB-account-capabilities/US-04
+  kind: story
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+  title: Understand status and appeal
 - id: story:DU-MB-marketplace-launch/US-01
   kind: story
   evidence:
@@ -701,6 +843,11 @@ nodes:
   evidence:
   - .ai/knowledge/requirements/DU-SH-brand-visual-language.md
   title: Read content comfortably
+- id: story:DU-SH-brand-visual-language/US-03
+  kind: story
+  evidence:
+  - .ai/knowledge/requirements/DU-SH-brand-visual-language.md
+  title: Recognize native controls and surfaces
 - id: story:DU-SH-marketplace-transaction-contract/US-01
   kind: story
   evidence:
@@ -789,7 +936,291 @@ nodes:
   kind: technology
   evidence:
   - package-lock.json
+- id: ticket:DU-MB-account-capabilities-T01
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T01.md
+  title: DU-MB-account-capabilities-T01 — Enter and recover one account
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-account-capabilities-T02
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T02.md
+  title: DU-MB-account-capabilities-T02 — Activate Seller and Service Provider capabilities independently
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-account-capabilities-T03
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T03.md
+  title: DU-MB-account-capabilities-T03 — Show distinct public trust and scoped enforcement
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-account-capabilities-T04
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T04.md
+  title: DU-MB-account-capabilities-T04 — Restore sessions and authorized destinations safely
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-brand-visual-language-T01
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-brand-visual-language-T01.md
+  title: DU-MB-brand-visual-language-T01 — Validate the mobile visual language
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T01
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T01.md
+  title: DU-MB-marketplace-launch-T01 — Build workspace shell and account-aware navigation
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T02
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T02.md
+  title: DU-MB-marketplace-launch-T02 — Browse Listings and Seller trust
+  state: ready
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T03
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T03.md
+  title: DU-MB-marketplace-launch-T03 — Find a Listing through room ideas and shared search
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T04
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T04.md
+  title: DU-MB-marketplace-launch-T04 — Gate Seller Shop and Listing creation by capability
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T05
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T05.md
+  title: DU-MB-marketplace-launch-T05 — Submit eligible Price Offers
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T06
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T06.md
+  title: DU-MB-marketplace-launch-T06 — Place a one-Seller Order
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T07
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T07.md
+  title: DU-MB-marketplace-launch-T07 — Track payment and fulfillment state
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T08
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T08.md
+  title: DU-MB-marketplace-launch-T08 — Resolve returns and disputes with private evidence
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T09
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T09.md
+  title: DU-MB-marketplace-launch-T09 — Show eligible marketplace Reviews and Seller response
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T10
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T10.md
+  title: DU-MB-marketplace-launch-T10 — Keep marketplace cache and drafts usable offline
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T11
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T11.md
+  title: DU-MB-marketplace-launch-T11 — Handle client contract versions and upgrades
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T12
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T12.md
+  title: DU-MB-marketplace-launch-T12 — Select and upload marketplace images safely
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T13
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T13.md
+  title: DU-MB-marketplace-launch-T13 — Open contextual marketplace Chat and resume links
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-marketplace-launch-T14
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T14.md
+  title: DU-MB-marketplace-launch-T14 — Show in-app Inbox and optional marketplace push
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T01
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T01.md
+  title: DU-MB-service-booking-launch-T01 — Gate Provider workspace and Offering creation
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T02
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T02.md
+  title: DU-MB-service-booking-launch-T02 — Browse Offerings, pricing and Provider trust
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T03
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T03.md
+  title: DU-MB-service-booking-launch-T03 — Submit a qualified Request to one Provider
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T04
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T04.md
+  title: DU-MB-service-booking-launch-T04 — Preview and accept a redacted Lead
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T05
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T05.md
+  title: DU-MB-service-booking-launch-T05 — Record Lead Outcomes and open contextual Chat
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T06
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T06.md
+  title: DU-MB-service-booking-launch-T06 — Show Pro trial, allowance and labelled sponsorship
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T07
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T07.md
+  title: DU-MB-service-booking-launch-T07 — Show eligible service Reviews
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T08
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T08.md
+  title: DU-MB-service-booking-launch-T08 — Publish a before-and-after room idea
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T09
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T09.md
+  title: DU-MB-service-booking-launch-T09 — Explore ideas and follow attributed Offering or Listing links
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T10
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T10.md
+  title: DU-MB-service-booking-launch-T10 — Keep service cache and drafts usable offline
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T11
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T11.md
+  title: DU-MB-service-booking-launch-T11 — Handle service contract versions and upgrades
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T12
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T12.md
+  title: DU-MB-service-booking-launch-T12 — Select and upload service images safely
+  state: blocked
+  external_key: null
+- id: ticket:DU-MB-service-booking-launch-T13
+  kind: ticket
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T13.md
+  title: DU-MB-service-booking-launch-T13 — Route service Inbox, push and deep links
+  state: blocked
+  external_key: null
 edges:
+- from: criterion:DU-MB-account-capabilities/AC-01
+  rel: belongs_to
+  to: story:DU-MB-account-capabilities/US-01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: criterion:DU-MB-account-capabilities/AC-02
+  rel: belongs_to
+  to: story:DU-MB-account-capabilities/US-01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: criterion:DU-MB-account-capabilities/AC-03
+  rel: belongs_to
+  to: story:DU-MB-account-capabilities/US-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: criterion:DU-MB-account-capabilities/AC-04
+  rel: belongs_to
+  to: story:DU-MB-account-capabilities/US-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: criterion:DU-MB-account-capabilities/AC-05
+  rel: belongs_to
+  to: story:DU-MB-account-capabilities/US-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: criterion:DU-MB-account-capabilities/AC-06
+  rel: belongs_to
+  to: story:DU-MB-account-capabilities/US-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: criterion:DU-MB-account-capabilities/AC-07
+  rel: belongs_to
+  to: story:DU-MB-account-capabilities/US-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: criterion:DU-MB-account-capabilities/AC-08
+  rel: belongs_to
+  to: story:DU-MB-account-capabilities/US-04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: criterion:DU-MB-account-capabilities/AC-09
+  rel: belongs_to
+  to: story:DU-MB-account-capabilities/US-04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: criterion:DU-MB-account-capabilities/AC-10
+  rel: belongs_to
+  to: story:DU-MB-account-capabilities/US-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
 - from: criterion:DU-MB-marketplace-launch/AC-01
   rel: belongs_to
   to: story:DU-MB-marketplace-launch/US-01
@@ -869,6 +1300,12 @@ edges:
   evidence:
   - .ai/knowledge/requirements/DU-MB-marketplace-launch.md
 - from: criterion:DU-MB-marketplace-launch/AC-14
+  rel: belongs_to
+  to: story:DU-MB-marketplace-launch/US-06
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-marketplace-launch.md
+- from: criterion:DU-MB-marketplace-launch/AC-15
   rel: belongs_to
   to: story:DU-MB-marketplace-launch/US-06
   status: CONFIRMED
@@ -976,6 +1413,12 @@ edges:
   status: CONFIRMED
   evidence:
   - .ai/knowledge/requirements/DU-MB-service-booking-launch.md
+- from: criterion:DU-MB-service-booking-launch/AC-18
+  rel: belongs_to
+  to: story:DU-MB-service-booking-launch/US-06
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-service-booking-launch.md
 - from: criterion:DU-SH-account-capabilities/AC-01
   rel: belongs_to
   to: story:DU-SH-account-capabilities/US-01
@@ -1045,6 +1488,12 @@ edges:
 - from: criterion:DU-SH-brand-visual-language/AC-04
   rel: belongs_to
   to: story:DU-SH-brand-visual-language/US-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-SH-brand-visual-language.md
+- from: criterion:DU-SH-brand-visual-language/AC-05
+  rel: belongs_to
+  to: story:DU-SH-brand-visual-language/US-03
   status: CONFIRMED
   evidence:
   - .ai/knowledge/requirements/DU-SH-brand-visual-language.md
@@ -1188,6 +1637,12 @@ edges:
   - .ai/knowledge/requirements/DU-SH-service-booking-contract.md
 - from: epic:DU-EP-hcmc-marketplace-services-launch
   rel: contains
+  to: feature:DU-MB-account-capabilities
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: epic:DU-EP-hcmc-marketplace-services-launch
+  rel: contains
   to: feature:DU-MB-marketplace-launch
   status: CONFIRMED
   evidence:
@@ -1198,6 +1653,48 @@ edges:
   status: CONFIRMED
   evidence:
   - .ai/knowledge/requirements/DU-MB-service-booking-launch.md
+- from: feature:DU-MB-account-capabilities
+  rel: has_story
+  to: story:DU-MB-account-capabilities/US-01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: feature:DU-MB-account-capabilities
+  rel: has_story
+  to: story:DU-MB-account-capabilities/US-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: feature:DU-MB-account-capabilities
+  rel: has_story
+  to: story:DU-MB-account-capabilities/US-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: feature:DU-MB-account-capabilities
+  rel: has_story
+  to: story:DU-MB-account-capabilities/US-04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: feature:DU-MB-account-capabilities
+  rel: relates_to
+  to: feature:DU-MB-marketplace-launch
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: feature:DU-MB-account-capabilities
+  rel: relates_to
+  to: feature:DU-MB-service-booking-launch
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
+- from: feature:DU-MB-account-capabilities
+  rel: relates_to
+  to: feature:DU-SH-account-capabilities
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-MB-account-capabilities.md
 - from: feature:DU-MB-marketplace-launch
   rel: has_story
   to: story:DU-MB-marketplace-launch/US-01
@@ -1375,6 +1872,12 @@ edges:
 - from: feature:DU-SH-brand-visual-language
   rel: has_story
   to: story:DU-SH-brand-visual-language/US-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/requirements/DU-SH-brand-visual-language.md
+- from: feature:DU-SH-brand-visual-language
+  rel: has_story
+  to: story:DU-SH-brand-visual-language/US-03
   status: CONFIRMED
   evidence:
   - .ai/knowledge/requirements/DU-SH-brand-visual-language.md
@@ -1734,3 +2237,501 @@ edges:
   status: CONFIRMED
   evidence:
   - package-lock.json
+- from: ticket:DU-MB-account-capabilities-T01
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T01.md
+- from: ticket:DU-MB-account-capabilities-T01
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T01.md
+- from: ticket:DU-MB-account-capabilities-T01
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T01.md
+- from: ticket:DU-MB-account-capabilities-T01
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-10
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T01.md
+- from: ticket:DU-MB-account-capabilities-T02
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-06
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T02.md
+- from: ticket:DU-MB-account-capabilities-T02
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-07
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T02.md
+- from: ticket:DU-MB-account-capabilities-T02
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-10
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T02.md
+- from: ticket:DU-MB-account-capabilities-T03
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-08
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T03.md
+- from: ticket:DU-MB-account-capabilities-T03
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-09
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T03.md
+- from: ticket:DU-MB-account-capabilities-T03
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-10
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T03.md
+- from: ticket:DU-MB-account-capabilities-T04
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T04.md
+- from: ticket:DU-MB-account-capabilities-T04
+  rel: covers
+  to: criterion:DU-MB-account-capabilities/AC-05
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-account-capabilities-T04.md
+- from: ticket:DU-MB-brand-visual-language-T01
+  rel: covers
+  to: criterion:DU-SH-brand-visual-language/AC-01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-brand-visual-language-T01.md
+- from: ticket:DU-MB-brand-visual-language-T01
+  rel: covers
+  to: criterion:DU-SH-brand-visual-language/AC-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-brand-visual-language-T01.md
+- from: ticket:DU-MB-brand-visual-language-T01
+  rel: covers
+  to: criterion:DU-SH-brand-visual-language/AC-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-brand-visual-language-T01.md
+- from: ticket:DU-MB-brand-visual-language-T01
+  rel: covers
+  to: criterion:DU-SH-brand-visual-language/AC-04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-brand-visual-language-T01.md
+- from: ticket:DU-MB-brand-visual-language-T01
+  rel: covers
+  to: criterion:DU-SH-brand-visual-language/AC-05
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-brand-visual-language-T01.md
+- from: ticket:DU-MB-marketplace-launch-T01
+  rel: blocked_by
+  to: ticket:DU-MB-account-capabilities-T03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T01.md
+- from: ticket:DU-MB-marketplace-launch-T01
+  rel: blocked_by
+  to: ticket:DU-MB-account-capabilities-T04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T01.md
+- from: ticket:DU-MB-marketplace-launch-T01
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T01.md
+- from: ticket:DU-MB-marketplace-launch-T01
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-10
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T01.md
+- from: ticket:DU-MB-marketplace-launch-T01
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-12
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T01.md
+- from: ticket:DU-MB-marketplace-launch-T01
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-13
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T01.md
+- from: ticket:DU-MB-marketplace-launch-T02
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T02.md
+- from: ticket:DU-MB-marketplace-launch-T02
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-09
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T02.md
+- from: ticket:DU-MB-marketplace-launch-T03
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T03.md
+- from: ticket:DU-MB-marketplace-launch-T03
+  rel: blocked_by
+  to: ticket:DU-MB-service-booking-launch-T09
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T03.md
+- from: ticket:DU-MB-marketplace-launch-T03
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-13
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T03.md
+- from: ticket:DU-MB-marketplace-launch-T03
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-14
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T03.md
+- from: ticket:DU-MB-marketplace-launch-T03
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-15
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T03.md
+- from: ticket:DU-MB-marketplace-launch-T04
+  rel: blocked_by
+  to: ticket:DU-MB-account-capabilities-T03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T04.md
+- from: ticket:DU-MB-marketplace-launch-T04
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T04.md
+- from: ticket:DU-MB-marketplace-launch-T04
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T04.md
+- from: ticket:DU-MB-marketplace-launch-T04
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-10
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T04.md
+- from: ticket:DU-MB-marketplace-launch-T04
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-11
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T04.md
+- from: ticket:DU-MB-marketplace-launch-T04
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-12
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T04.md
+- from: ticket:DU-MB-marketplace-launch-T05
+  rel: blocked_by
+  to: ticket:DU-MB-account-capabilities-T04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T05.md
+- from: ticket:DU-MB-marketplace-launch-T05
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T05.md
+- from: ticket:DU-MB-marketplace-launch-T05
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T05.md
+- from: ticket:DU-MB-marketplace-launch-T06
+  rel: blocked_by
+  to: ticket:DU-MB-account-capabilities-T04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T06.md
+- from: ticket:DU-MB-marketplace-launch-T06
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T06.md
+- from: ticket:DU-MB-marketplace-launch-T06
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T06.md
+- from: ticket:DU-MB-marketplace-launch-T07
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T07.md
+- from: ticket:DU-MB-marketplace-launch-T07
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T06
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T07.md
+- from: ticket:DU-MB-marketplace-launch-T07
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T07.md
+- from: ticket:DU-MB-marketplace-launch-T08
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T07
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T08.md
+- from: ticket:DU-MB-marketplace-launch-T08
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T12
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T08.md
+- from: ticket:DU-MB-marketplace-launch-T08
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T08.md
+- from: ticket:DU-MB-marketplace-launch-T09
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T07
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T09.md
+- from: ticket:DU-MB-marketplace-launch-T09
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T09.md
+- from: ticket:DU-MB-marketplace-launch-T10
+  rel: blocked_by
+  to: ticket:DU-MB-account-capabilities-T04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T10.md
+- from: ticket:DU-MB-marketplace-launch-T10
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-06
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T10.md
+- from: ticket:DU-MB-marketplace-launch-T11
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-05
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T11.md
+- from: ticket:DU-MB-marketplace-launch-T12
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-07
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T12.md
+- from: ticket:DU-MB-marketplace-launch-T13
+  rel: blocked_by
+  to: ticket:DU-MB-account-capabilities-T04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T13.md
+- from: ticket:DU-MB-marketplace-launch-T13
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T13.md
+- from: ticket:DU-MB-marketplace-launch-T13
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T13.md
+- from: ticket:DU-MB-marketplace-launch-T13
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T06
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T13.md
+- from: ticket:DU-MB-marketplace-launch-T13
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T13.md
+- from: ticket:DU-MB-marketplace-launch-T14
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T14.md
+- from: ticket:DU-MB-marketplace-launch-T14
+  rel: blocked_by
+  to: ticket:DU-MB-marketplace-launch-T13
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T14.md
+- from: ticket:DU-MB-marketplace-launch-T14
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T14.md
+- from: ticket:DU-MB-marketplace-launch-T14
+  rel: covers
+  to: criterion:DU-MB-marketplace-launch/AC-08
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-marketplace-launch-T14.md
+- from: ticket:DU-MB-service-booking-launch-T01
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-12
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T01.md
+- from: ticket:DU-MB-service-booking-launch-T01
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-13
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T01.md
+- from: ticket:DU-MB-service-booking-launch-T01
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-14
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T01.md
+- from: ticket:DU-MB-service-booking-launch-T02
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T02.md
+- from: ticket:DU-MB-service-booking-launch-T02
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-11
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T02.md
+- from: ticket:DU-MB-service-booking-launch-T03
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-01
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T03.md
+- from: ticket:DU-MB-service-booking-launch-T04
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-02
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T04.md
+- from: ticket:DU-MB-service-booking-launch-T05
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-03
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T05.md
+- from: ticket:DU-MB-service-booking-launch-T05
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-05
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T05.md
+- from: ticket:DU-MB-service-booking-launch-T06
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-04
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T06.md
+- from: ticket:DU-MB-service-booking-launch-T07
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-10
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T07.md
+- from: ticket:DU-MB-service-booking-launch-T08
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-16
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T08.md
+- from: ticket:DU-MB-service-booking-launch-T09
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-15
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T09.md
+- from: ticket:DU-MB-service-booking-launch-T09
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-17
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T09.md
+- from: ticket:DU-MB-service-booking-launch-T09
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-18
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T09.md
+- from: ticket:DU-MB-service-booking-launch-T10
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-07
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T10.md
+- from: ticket:DU-MB-service-booking-launch-T11
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-06
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T11.md
+- from: ticket:DU-MB-service-booking-launch-T12
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-08
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T12.md
+- from: ticket:DU-MB-service-booking-launch-T13
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-05
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T13.md
+- from: ticket:DU-MB-service-booking-launch-T13
+  rel: covers
+  to: criterion:DU-MB-service-booking-launch/AC-09
+  status: CONFIRMED
+  evidence:
+  - .ai/knowledge/work/DU-MB-service-booking-launch-T13.md
