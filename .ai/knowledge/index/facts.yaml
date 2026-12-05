@@ -1,38 +1,38 @@
 schema: ai-skill-os/knowledge-facts/v1
-updated_at: '2026-10-08T16:19:16+00:00'
+updated_at: '2026-12-05T09:00:43+00:00'
 facts:
 - id: ci:github-actions
   status: CONFIRMED
   evidence: .github/workflows/ci.yml
-  sha256: 734ecb1232e9724f3881c68c271c58f342f96ec91fb505f0650f84fedeaccae6
+  sha256: 259e6a4e2b24de94b50442c4b407222646bff3fe0d9bdebadbe83e446a13c571
   source: detector
 - id: framework:expo
   status: CONFIRMED
   evidence: package.json
   detail: dependency 'expo'
-  sha256: d817e3ded3a5dcfd8cac47c62e98c1c93029aa6adde0237459b4238836d53f7b
+  sha256: fbba265911c3e892c7596d065d3d4a688dd9b1f478efbeb0845303244df7e1ab
   source: detector
 - id: framework:react
   status: CONFIRMED
   evidence: package.json
   detail: dependency 'react'
-  sha256: d817e3ded3a5dcfd8cac47c62e98c1c93029aa6adde0237459b4238836d53f7b
+  sha256: fbba265911c3e892c7596d065d3d4a688dd9b1f478efbeb0845303244df7e1ab
   source: detector
 - id: framework:react-native
   status: CONFIRMED
   evidence: package.json
   detail: dependency 'react-native'
-  sha256: d817e3ded3a5dcfd8cac47c62e98c1c93029aa6adde0237459b4238836d53f7b
+  sha256: fbba265911c3e892c7596d065d3d4a688dd9b1f478efbeb0845303244df7e1ab
   source: detector
 - id: language:javascript
   status: CONFIRMED
   evidence: package.json
-  sha256: d817e3ded3a5dcfd8cac47c62e98c1c93029aa6adde0237459b4238836d53f7b
+  sha256: fbba265911c3e892c7596d065d3d4a688dd9b1f478efbeb0845303244df7e1ab
   source: detector
 - id: language:typescript
   status: CONFIRMED
   evidence: tsconfig.json
-  sha256: ffa7ce477f01575d308f0b789fee1adb8f08b208ad0c0358f64c28d3aa8d1697
+  sha256: 5bb1ca8bf4111f5a1f2253c4f6d227c1aaf02a45982eb7b3c2caf97bc1ebeb35
   source: detector
 - id: pm:npm
   status: CONFIRMED
