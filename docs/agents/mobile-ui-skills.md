@@ -2,7 +2,7 @@
 
 Start with [Shared brand, native mobile UI](../../../decoup-specs/docs/shared-brand-native-ui.md) for prompts, approval flow and native validation. This is workflow guidance, not an approved brand specification.
 
-Installed: Impeccable, the project-owned decoup-mb-skillui adapter, expo-overview, expo-native-ui and expo-design-system. [external-skills-source.json](external-skills-source.json) records provider sources and licenses. [The skill guide](../AGENT_SKILLS_GUIDE.md) lists exact paths and outputs. These allow matching-task selection and direct invocation, not scheduled operation.
+Installed: expo-overview, expo-native-ui and expo-design-system from the AI Skill OS (pinned in `.ai/lock.yaml`, license in each skill's `licenses/`), plus the vendored Impeccable and the project-owned decoup-mb-skillui adapter. [external-skills-source.json](external-skills-source.json) records the vendored source and license. [The skill guide](../AGENT_SKILLS_GUIDE.md) lists exact paths and outputs. These allow matching-task selection and direct invocation, not scheduled operation.
 
 ## Design flow
 
@@ -14,7 +14,7 @@ Installed: Impeccable, the project-owned decoup-mb-skillui adapter, expo-overvie
 
 ## Local interpretation
 
-- Keep provider originals unchanged. Customize this project-owned guidance or register a differently named local adaptation. The Matt updater must not modify Impeccable or Expo; audit provider updates separately before approving changes.
+- Keep provider originals unchanged. Customize this project-owned guidance or register a differently named local adaptation. Expo skills update only through `ai-skills update` (reviewed in the Skill OS); Impeccable is vendored here and updated by a separate, approved review.
 - Consume approved shared brand revisions. Extracted web designs and upstream examples are not approval. Do not fabricate a shared spec or brand palette to complete setup.
 - Future native theme/primitives stay behind src/shared/ui/index.ts; private views stay in domain internals. No parallel src/theme/src/components trees or new components are created now.
 - expo-ui is an explicit component-selection dependency in upstream native guidance but is not installed. Before such implementation, report the gap and propose a scoped skill/dependency review. Likewise do not pretend expo-router, expo-animation or other routing targets are installed.

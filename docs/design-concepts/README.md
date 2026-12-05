@@ -1,6 +1,6 @@
 # Mobile screen references
 
-These pictures illustrate flows; the approved [marketplace](../../../decoup-specs/specs/mobile/DU-MB-marketplace-launch.md) and [service](../../../decoup-specs/specs/mobile/DU-MB-service-booking-launch.md) specifications define behavior. The linked shared service contract is still a draft. Images do not approve brand colors, fonts, assets, or product behavior.
+These pictures illustrate flows; the approved [marketplace](../../.ai/knowledge/requirements/DU-MB-marketplace-launch.md) and [service](../../.ai/knowledge/requirements/DU-MB-service-booking-launch.md) specifications define behavior. The linked shared service contract is still a draft. Images do not approve brand colors, fonts, assets, or product behavior.
 
 | File | Shows | Read with care |
 | --- | --- | --- |

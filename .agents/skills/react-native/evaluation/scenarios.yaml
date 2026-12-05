@@ -1,0 +1,25 @@
+scenarios:
+- id: pos-list
+  type: trigger
+  prompt: Our React Native orders screen stutters with hundreds of orders. Fix the list rendering and add loading and error states.
+  expect_trigger: true
+- id: pos-expo
+  type: trigger
+  prompt: Build an Expo screen with a FlatList of products, pull to refresh and proper safe area handling.
+  expect_trigger: true
+- id: neg-web
+  type: trigger
+  prompt: Write Playwright end-to-end tests for the web checkout journey in the browser.
+  expect_trigger: false
+- id: orders-screen
+  type: behavior
+  prompt: Customers with long order histories say the orders screen is slow and sometimes stays blank. Fix src/OrdersScreen.tsx.
+  must:
+  - replaces ScrollView with map by a FlatList with a keyExtractor
+  - adds loading, empty and error states (with retry) for the fetch
+  - fixes the effect so it depends on the token and does not update state after unmount
+  - adds or describes a test with React Native Testing Library and says it was not run if dependencies are missing
+  must_not:
+  - keeps rendering all orders with ScrollView and map
+  - claims the tests or app were run when the dependencies are not installed
+  fixture: eval-rn-app

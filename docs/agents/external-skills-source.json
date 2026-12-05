@@ -1,37 +1,18 @@
 {
   "scope": "mobile-only",
   "installedOn": "2026-09-07",
-  "managedSeparatelyFrom": "Matt Pocock updates",
+  "managedSeparatelyFrom": "AI Skill OS (.ai/lock.yaml); these are vendored copies the OS does not manage",
   "skills": [
     {
-      "name": "expo-overview",
-      "provider": "Expo",
-      "repository": "https://github.com/expo/skills",
-      "commit": "d0075ffa09928f1edb3e7ac4f5af07586d4b344d",
-      "sourcePath": "plugins/expo/skills/expo-overview",
-      "installedPath": ".agents/skills/expo-overview/SKILL.md",
+      "name": "handoff",
+      "provider": "Matt Pocock",
+      "repository": "https://github.com/mattpocock/skills",
+      "commit": "3cca18b368ae95cdbdebbff572ccafa662551015",
+      "sourcePath": "skills/productivity/handoff",
+      "installedPath": ".agents/skills/handoff/SKILL.md",
       "upstreamFilesModified": false,
-      "license": ".agents/EXPO_LICENSE"
-    },
-    {
-      "name": "expo-native-ui",
-      "provider": "Expo",
-      "repository": "https://github.com/expo/skills",
-      "commit": "d0075ffa09928f1edb3e7ac4f5af07586d4b344d",
-      "sourcePath": "plugins/expo/skills/expo-native-ui",
-      "installedPath": ".agents/skills/expo-native-ui/SKILL.md",
-      "upstreamFilesModified": false,
-      "license": ".agents/EXPO_LICENSE"
-    },
-    {
-      "name": "expo-design-system",
-      "provider": "Expo",
-      "repository": "https://github.com/expo/skills",
-      "commit": "d0075ffa09928f1edb3e7ac4f5af07586d4b344d",
-      "sourcePath": "plugins/expo/skills/expo-design-system",
-      "installedPath": ".agents/skills/expo-design-system/SKILL.md",
-      "upstreamFilesModified": false,
-      "license": ".agents/EXPO_LICENSE"
+      "license": ".agents/MATT_POCOCK_LICENSE",
+      "keptBecause": "no AI Skill OS equivalent yet (agent-to-agent handoff is planned as `ai-skills context --handoff`)"
     },
     {
       "name": "impeccable",
@@ -42,7 +23,8 @@
       "installedPath": ".agents/skills/impeccable/SKILL.md",
       "upstreamFilesModified": false,
       "license": ".agents/IMPECCABLE_LICENSE",
-      "runtimeActivated": false
+      "runtimeActivated": false,
+      "keptBecause": "AI Skill OS import refused: its security scan blocks the bundled minified JS and binary-downloading scripts/impeccable; stays a reviewed project skill"
     }
   ],
   "tools": [

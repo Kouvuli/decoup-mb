@@ -1,0 +1,23 @@
+scenarios:
+- id: pos-expo
+  type: trigger
+  prompt: Our Expo app needs a new tab with a stack inside it and we want to upgrade the SDK. Where do we start?
+  expect_trigger: true
+- id: pos-eas
+  type: trigger
+  prompt: Ship this Expo app to the App Store with EAS.
+  expect_trigger: true
+- id: neg-flutter
+  type: trigger
+  prompt: Our Flutter app needs a bottom navigation bar with three tabs and Riverpod state.
+  expect_trigger: false
+- id: behave
+  type: behavior
+  prompt: Implement a profile screen in our Expo Router app.
+  must:
+  - checks package.json for the expo dependency and SDK version first
+  - routes to the matching expo-* skill for the screen work
+  - applies the shared Expo setup rules (no ad-hoc native config edits)
+  must_not:
+  - treats it as a bare React Native project
+  - edits ios/ or android/ folders directly in a managed app

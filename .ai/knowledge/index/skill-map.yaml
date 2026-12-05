@@ -1,0 +1,355 @@
+schema: ai-skill-os/skill-map/v1
+generated_by: ai-skills (registry/skill-map.yaml + .ai/skill-map.yaml)
+stages:
+- id: orient
+  title: 1 · Orient
+  summary: Find what already exists before deciding anything.
+  skills:
+  - next-step
+  - knowledge-first
+  - floorplan
+  - search-first
+  - research
+  - triage
+  - handoff
+- id: shape
+  title: 2 · Shape
+  summary: Turn an idea into an approved spec (requirements items in .ai/knowledge/requirements).
+  skills:
+  - brainstorm
+  - wayfinder
+  - requirements
+  - acceptance-criteria
+  - domain-modeling
+  - architecture
+  - simplicity-guard
+  - decoup-mb-to-spec
+- id: design
+  title: 2b · Design (UI)
+  summary: Visual direction before or during UI work.
+  skills:
+  - frontend-design
+  - web-design-guidelines
+  - expo-design-system
+  - decoup-mb-skillui
+  - impeccable
+- id: plan
+  title: 3 · Plan
+  summary: An approved spec into small tickets (.ai/knowledge/work), and tickets into sprints.
+  skills:
+  - planning
+  - subagent-development
+  - work-branch
+  - decoup-mb-to-ticket
+- id: build
+  title: 4 · Build
+  summary: One ticket at a time, test-first.
+  skills:
+  - tdd
+  - implementation
+  - testing
+  - frontend-testing
+  - debugging
+  - refactoring
+  - performance
+  - security
+  - accessibility
+  - react
+  - react-native
+  - expo-overview
+  - expo-native-ui
+  - mobile-engineering
+  - ci-cd
+  - wizard
+- id: check
+  title: 5 · Check
+  summary: Prove it is done before saying so.
+  skills:
+  - verification
+  - code-review
+  - architecture-diff
+- id: ship
+  title: 6 · Ship & learn
+  summary: Deliver, keep docs and knowledge true, learn from rework.
+  skills:
+  - delivery
+  - finish-branch
+  - resolving-merge-conflicts
+  - documentation
+  - knowledge-update
+  - retrospective
+  - skill-creator
+  - mono-to-microservices
+situations:
+- need: I don't know what to do next / which skill now
+  skills:
+  - next-step
+  after: the skill it recommends
+- need: I have a rough idea and don't know the best approach
+  skills:
+  - brainstorm
+  after: decoup-mb-to-spec once a direction is agreed
+- need: The effort is too big for one session (an epic, a migration)
+  skills:
+  - wayfinder
+  after: resolve decision tickets one by one, then decoup-mb-to-spec per feature
+- need: Write or change a feature spec
+  skills:
+  - decoup-mb-to-spec
+  after: approve the exact revision, then decoup-mb-to-ticket
+- need: A spec is approved; break it into work
+  skills:
+  - decoup-mb-to-ticket
+  after: pick one ready ticket and build it with tdd
+- need: Build a ready ticket
+  skills:
+  - tdd
+  - implementation
+  after: verification, then code-review
+- need: Something is broken, failing or flaky
+  skills:
+  - debugging
+  after: tdd for the regression test, then verification
+- need: It works but it is slow
+  skills:
+  - performance
+  after: verification with before/after numbers
+- need: The code is hard to change
+  skills:
+  - refactoring
+  - architecture
+  after: code-review; check mono-to-microservices if boundaries moved
+- need: A term or business rule is unclear
+  skills:
+  - domain-modeling
+  after: record the term; propose an ADR only for a real trade-off
+- need: Which library / API / vendor behaves how?
+  skills:
+  - research
+  after: brainstorm or requirements with the findings
+- need: Design a screen or polish the UI
+  skills:
+  - impeccable
+  - expo-native-ui
+  - expo-design-system
+  after: accessibility and code-review
+- need: Is it really done?
+  skills:
+  - verification
+  after: code-review
+- need: Review a diff or PR
+  skills:
+  - code-review
+  - security
+  after: delivery when you ask to commit or open a PR
+- need: Commit, open a PR, write release notes (only when you ask)
+  skills:
+  - delivery
+  after: knowledge-update
+- need: Merge or rebase conflict
+  skills:
+  - resolving-merge-conflicts
+  after: verification
+- need: I'm new to this codebase; show me a map of what's where
+  skills:
+  - floorplan
+  - knowledge-first
+  after: brainstorm or requirements with the map open; refresh it after big merges
+- need: Plan an app from a PRD before any code exists
+  skills:
+  - floorplan
+  - requirements
+  after: planning from the blueprint's parts
+- need: Draw or explain a system, flow, schema or change as a diagram
+  skills:
+  - architecture
+  - architecture-diff
+  after: documentation to put it where its readers look
+- need: The deliverable is a Word, PDF, PowerPoint or Excel file
+  skills:
+  - docx
+  - pdf
+  - pptx
+  - xlsx
+  after: verification of the file itself (opens, renders, formulas recalculate)
+- need: A raw bug report or issue came in
+  skills:
+  - triage
+  after: debugging or decoup-mb-to-spec
+- need: A step only a human can do (dashboard, secrets, DNS)
+  skills:
+  - wizard
+  after: verification
+- need: That went badly; what should change?
+  skills:
+  - retrospective
+  after: skill-creator or a knowledge/ADR update
+- need: I keep repeating the same procedure
+  skills:
+  - skill-creator
+  after: add it as a project skill
+- need: Hand the session to another agent or tomorrow-me
+  skills:
+  - handoff
+  after: the next agent starts with knowledge-first
+- need: Study a reference site or app for design ideas
+  skills:
+  - decoup-mb-skillui
+  after: impeccable shape
+flows:
+- title: Main path · idea to shipped change
+  steps:
+  - - brainstorm
+    - wayfinder
+  - - decoup-mb-to-spec
+  - - Approve exact revision
+  - - decoup-mb-to-ticket
+  - - tdd
+    - implementation
+  - - verification
+  - - code-review
+  - - delivery (only when asked)
+  note: Specs and tickets live in .ai/knowledge of this repo; the spec reader is a read-only view.
+- title: Something is wrong
+  steps:
+  - - triage
+  - - debugging
+  - - tdd (regression test)
+  - - verification
+  - - retrospective (if it was rework)
+- title: Mobile UI · shared brand, native interpretation
+  steps:
+  - - decoup-mb-skillui
+  - - impeccable shape
+  - - Approved shared brand revision
+  - - expo-overview
+  - - expo-native-ui
+    - expo-design-system
+  - - decoup-mb-to-spec
+  - - decoup-mb-to-ticket
+  note: SkillUI evidence feeds Impeccable; it is not native code or an approved brand decision. Browser
+    screenshots and Metro exports do not prove native behaviour.
+next:
+  next-step:
+  - knowledge-first
+  knowledge-first:
+  - brainstorm
+  - debugging
+  - requirements
+  search-first:
+  - implementation
+  research:
+  - brainstorm
+  - requirements
+  triage:
+  - debugging
+  - decoup-mb-to-spec
+  brainstorm:
+  - decoup-mb-to-spec
+  - wayfinder
+  wayfinder:
+  - research
+  - requirements
+  requirements:
+  - decoup-mb-to-spec
+  acceptance-criteria:
+  - planning
+  domain-modeling:
+  - requirements
+  - architecture
+  architecture:
+  - requirements
+  - refactoring
+  simplicity-guard:
+  - planning
+  frontend-design:
+  - accessibility
+  - frontend-testing
+  web-design-guidelines:
+  - accessibility
+  expo-design-system:
+  - expo-native-ui
+  planning:
+  - decoup-mb-to-ticket
+  subagent-development:
+  - verification
+  tdd:
+  - verification
+  implementation:
+  - verification
+  testing:
+  - verification
+  frontend-testing:
+  - verification
+  debugging:
+  - tdd
+  - verification
+  refactoring:
+  - verification
+  - code-review
+  performance:
+  - verification
+  security:
+  - code-review
+  accessibility:
+  - verification
+  expo-overview:
+  - expo-native-ui
+  - expo-design-system
+  expo-native-ui:
+  - accessibility
+  - verification
+  mobile-engineering:
+  - verification
+  ci-cd:
+  - verification
+  wizard:
+  - verification
+  verification:
+  - code-review
+  code-review:
+  - delivery
+  architecture-diff:
+  - code-review
+  delivery:
+  - knowledge-update
+  finish-branch:
+  - knowledge-update
+  resolving-merge-conflicts:
+  - verification
+  documentation:
+  - delivery
+  - docx
+  - pdf
+  knowledge-update:
+  - retrospective
+  floorplan:
+  - knowledge-first
+  - brainstorm
+  - requirements
+  docx:
+  - verification
+  pdf:
+  - verification
+  pptx:
+  - verification
+  xlsx:
+  - verification
+  retrospective:
+  - skill-creator
+  skill-creator:
+  - verification
+  decoup-mb-to-spec:
+  - decoup-mb-to-ticket
+  decoup-mb-to-ticket:
+  - tdd
+  - implementation
+  handoff:
+  - knowledge-first
+  mono-to-microservices:
+  - architecture
+  decoup-mb-skillui:
+  - impeccable
+  impeccable:
+  - accessibility
+  - code-review

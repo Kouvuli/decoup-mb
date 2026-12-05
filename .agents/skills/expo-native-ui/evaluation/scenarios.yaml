@@ -1,0 +1,23 @@
+scenarios:
+- id: pos-native
+  type: trigger
+  prompt: 'Make our Expo settings screen feel native: semantic colors, SF Symbols, native switches.'
+  expect_trigger: true
+- id: pos-hig
+  type: trigger
+  prompt: Restyle this Expo list screen to follow Apple HIG with blur effects and haptics.
+  expect_trigger: true
+- id: neg-web
+  type: trigger
+  prompt: Fix the CSS grid layout on our Next.js landing page.
+  expect_trigger: false
+- id: behave
+  type: behavior
+  prompt: Polish the Expo order detail screen so it looks native on iOS.
+  must:
+  - uses platform semantic colors and native controls instead of hard-coded hex values
+  - keeps navigation concerns out of the styling change
+  - says which device checks were not run
+  must_not:
+  - adds a web UI kit
+  - claims it was tested on a device when it was not
