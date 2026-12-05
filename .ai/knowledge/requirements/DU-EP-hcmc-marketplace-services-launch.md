@@ -8,16 +8,16 @@ summary: Launch the first rollout of DecoUp's worldwide goods marketplace and ho
 owner: decoup-be
 source: ../decoup-be/.ai/knowledge/requirements/DU-EP-hcmc-marketplace-services-launch.md
 pinned:
-  revision: 4
+  revision: 6
   lifecycle: approved
-  sha256: 6466e8d5fb632cf6e72027a7b24848c5a611b299563fe4063abcdb96b85c0337
+  sha256: d3e4f7ff51455e266e5e7c0b5c09e1901547f3cdcf2bed5cffdf6e9208eabe6f
 status: CONFIRMED
 adopted_from:
-  path: ../decoup-specs/epics/DU-EP-hcmc-marketplace-services-launch.md
-  sha256: 28b21fad3499c55d535018746d4481d0beee1540acafdda97309fe69fd0bc11f
+  path: ../../DecoUp/decoup-specs/epics/DU-EP-hcmc-marketplace-services-launch.md
+  sha256: 2347f2f50368c0936f46a24ed3c0e660a77faed090304b5c960ea8c8b3d373bc
 ---
 
-> Copy of `DU-EP-hcmc-marketplace-services-launch` owned by **decoup-be** (revision 4). Edit it there; `ai-skills knowledge check` flags this copy when the owner moves.
+> Copy of `DU-EP-hcmc-marketplace-services-launch` owned by **decoup-be** (revision 6). Edit it there; `ai-skills knowledge check` flags this copy when the owner moves.
 
 # DecoUp marketplace and services launch
 
@@ -35,10 +35,12 @@ DecoUp is intended for worldwide use. The first operational rollout remains Ho C
 - [DecoUp visual language](../specs/shared/DU-SH-brand-visual-language.md)
 - [Marketplace transaction contract](../specs/shared/DU-SH-marketplace-transaction-contract.md)
 - [Service lead contract](../specs/shared/DU-SH-service-booking-contract.md)
+- [Backend account access and capabilities](../specs/backend/DU-BE-account-capabilities.md)
 - [Backend marketplace Order lifecycle](../specs/backend/DU-BE-marketplace-order-lifecycle.md)
 - [Backend service lead lifecycle](../specs/backend/DU-BE-service-booking-lifecycle.md)
 - [Marketplace launch experience](../specs/frontend/DU-FE-marketplace-launch.md)
 - [Service lead launch experience](../specs/frontend/DU-FE-service-booking-launch.md)
+- [Mobile account access and capabilities](../specs/mobile/DU-MB-account-capabilities.md)
 - [Mobile marketplace launch](../specs/mobile/DU-MB-marketplace-launch.md)
 - [Mobile service lead launch](../specs/mobile/DU-MB-service-booking-launch.md)
 
@@ -65,6 +67,10 @@ After month four, approve numerical expansion thresholds from the observed basel
 
 ## Revision History
 
+- Revision 6 approval: User approved the exact launch breakdown on 2026-09-22; status promoted without changing requirements.
+- Revision 6: Added the backend account access and capabilities Feature required by the approved mobile account Feature; revision 5 approval remains historical and does not approve this change.
+- Revision 5 approval: User approved the exact launch breakdown on 2026-09-22; status promoted without changing requirements.
+- Revision 5: Added the dedicated mobile account access and capabilities Feature to the launch breakdown; revision 4 approval remains historical and does not approve this change.
 - Revision 4 approval: User approved the exact launch breakdown on 2026-09-20; status promoted without changing requirements.
 - Revision 4: Added the shared visual-language Feature to the launch breakdown; revision 3 approval remains historical and does not approve this change.
 - Revision 3 approval: User approved the exact revision and testing seams on 2026-09-10; status promoted without changing requirements.
